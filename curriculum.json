@@ -1,0 +1,398 @@
+{
+  "materia": "Incantesimi",
+  "fonte": "https://docs.google.com/spreadsheets/d/1LVjBSyufq96RX27X95H4eVG2WhtGtV6dqzvlWpEXulo/edit",
+  "data": "2026-12-07",
+  "incantesimi": [
+    {
+      "name": "Levioso",
+      "year": 1,
+      "effect": "Sospende le persone in aria",
+      "source_year": "1",
+      "source_effect": "sospende le persone in aria"
+    },
+    {
+      "name": "Lumos",
+      "year": 1,
+      "effect": "Produce luce dalla bacchetta",
+      "source_year": "1",
+      "source_effect": "luce dalla bacchetta"
+    },
+    {
+      "name": "Periculum",
+      "year": 1,
+      "effect": "Rivela la propria posizione",
+      "source_year": "1",
+      "source_effect": "Rivela la tua posizone"
+    },
+    {
+      "name": "Wingardium leviosa",
+      "year": 1,
+      "effect": "Muove gli oggetti e li fa levitare",
+      "source_year": "1",
+      "source_effect": "muove gli oggetti e li fa levitare"
+    },
+    {
+      "name": "Accio",
+      "year": 2,
+      "effect": "Attira gli oggetti",
+      "source_year": "2",
+      "source_effect": "Attira gli oggetti"
+    },
+    {
+      "name": "Colloshoo",
+      "year": 2,
+      "effect": "Incolla le scarpe",
+      "source_year": "2",
+      "source_effect": "le scarpe si incollano"
+    },
+    {
+      "name": "Depulso",
+      "year": 2,
+      "effect": "Respinge gli oggetti",
+      "source_year": "2",
+      "source_effect": "respinge gli oggetti"
+    },
+    {
+      "name": "Alohomora",
+      "year": 3,
+      "effect": "Apre le porte",
+      "source_year": "3",
+      "source_effect": "apre le porte"
+    },
+    {
+      "name": "Arresto momentum",
+      "year": 3,
+      "effect": "Rallenta il bersaglio",
+      "source_year": "3",
+      "source_effect": "rallenta il bersaglio"
+    },
+    {
+      "name": "Colloportus",
+      "year": 3,
+      "effect": "Chiude le porte",
+      "source_year": "3",
+      "source_effect": "chiude le porte"
+    },
+    {
+      "name": "Descendo",
+      "year": 3,
+      "effect": "Schianta a terra il bersaglio",
+      "source_year": "3",
+      "source_effect": "schianta a terra il bersaglio"
+    },
+    {
+      "name": "Ventus",
+      "year": 3,
+      "effect": "Crea una raffica di vento",
+      "source_year": "3",
+      "source_effect": "Crea una già di vento"
+    },
+    {
+      "name": "Depulso fortis",
+      "year": 5,
+      "effect": "Produce un’onda d’urto più forte di Depulso",
+      "source_year": "5",
+      "source_effect": "onda d'urto + forte di depulso"
+    },
+    {
+      "name": "Diffindo",
+      "year": 5,
+      "effect": "Produce un taglio rapido",
+      "source_year": "5",
+      "source_effect": "Taglio rapido"
+    },
+    {
+      "name": "Reparo",
+      "year": 5,
+      "effect": "Ripara gli oggetti",
+      "source_year": "5",
+      "source_effect": "Ripara gli oggetti"
+    },
+    {
+      "name": "Scorgify",
+      "year": 5,
+      "effect": "È un incantesimo di pulizia",
+      "source_year": "5",
+      "source_effect": "incantesimo di pulizia"
+    },
+    {
+      "name": "Descendo frenges",
+      "year": 6,
+      "effect": "È un potenziamento di Descendo",
+      "source_year": "6",
+      "source_effect": "potenziamento di descendo"
+    },
+    {
+      "name": "Incendio",
+      "year": 6,
+      "effect": "Incendia le persone",
+      "source_year": "6",
+      "source_effect": "incendia le persone"
+    },
+    {
+      "name": "Saxa surgite",
+      "year": 7,
+      "effect": "Produce un golem di pietra",
+      "source_year": "7/post",
+      "source_effect": "Golem di pietra"
+    }
+  ],
+  "lezioni": [
+    {
+      "year": 1,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Levioso",
+        "Lumos"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Levioso",
+        "Lumos"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Periculum",
+        "Wingardium leviosa"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Periculum",
+        "Wingardium leviosa"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Accio",
+        "Colloshoo"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Accio",
+        "Colloshoo"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Depulso"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Depulso"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Alohomora",
+        "Arresto momentum",
+        "Colloportus"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Alohomora",
+        "Arresto momentum",
+        "Colloportus"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Descendo",
+        "Ventus"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Descendo",
+        "Ventus"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": []
+    },
+    {
+      "year": 4,
+      "week": 1,
+      "number": 2,
+      "type": "consolidamento",
+      "spells": []
+    },
+    {
+      "year": 4,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": []
+    },
+    {
+      "year": 4,
+      "week": 2,
+      "number": 4,
+      "type": "consolidamento",
+      "spells": []
+    },
+    {
+      "year": 5,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Depulso fortis",
+        "Diffindo"
+      ]
+    },
+    {
+      "year": 5,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Depulso fortis",
+        "Diffindo"
+      ]
+    },
+    {
+      "year": 5,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Reparo",
+        "Scorgify"
+      ]
+    },
+    {
+      "year": 5,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Reparo",
+        "Scorgify"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Descendo frenges"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Descendo frenges"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Incendio"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Incendio"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Saxa surgite"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Saxa surgite"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": []
+    },
+    {
+      "year": 7,
+      "week": 2,
+      "number": 4,
+      "type": "consolidamento",
+      "spells": []
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "incantesimi_inclusi": 19,
+  "incantesimi_esclusi": [
+    {
+      "name": "Suspensio",
+      "assignment": "Auror"
+    },
+    {
+      "name": "Blink",
+      "assignment": "Club"
+    },
+    {
+      "name": "Portus",
+      "assignment": "Club"
+    },
+    {
+      "name": "Specialis revelio",
+      "assignment": "Club Pozioni"
+    },
+    {
+      "name": "Aparecium",
+      "assignment": "da valutare"
+    },
+    {
+      "name": "Praesagium",
+      "assignment": "Divinazione"
+    },
+    {
+      "name": "Mobilius",
+      "assignment": "OOC"
+    },
+    {
+      "name": "Reversus",
+      "assignment": "OOC"
+    },
+    {
+      "name": "Diffindo geminum",
+      "assignment": "post"
+    },
+    {
+      "name": "Incendio maxima",
+      "assignment": "post"
+    },
+    {
+      "name": "Levioso retineo",
+      "assignment": "post"
+    },
+    {
+      "name": "Silecio",
+      "assignment": "Scene Rp"
+    }
+  ],
+  "pagine": 70,
+  "parole_manuscritto": 11632,
+  "regole": [
+    "Solo assegnazioni scolastiche da 1 a 7; 7/post limitato al settimo anno",
+    "Prima lezione settimanale teorica; seconda pratica",
+    "Nessuna capacità, durata o valore numerico aggiunto alle descrizioni",
+    "Classificazione e nomi del registro conservati; prosa delle note corretta senza ampliarne l’effetto",
+    "Anni senza nuove formule dedicati al consolidamento"
+  ],
+  "sha256_html": "2753dcc7c0ec30b74a8724a0f5cf57f350c3e5122cafdd734d31171ce4b70f49"
+}
