@@ -326,7 +326,7 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nArresto momentum\n31\nColloportus\n32\nAnno III · Semestre 2 · Apprendimento\n34\nAnno III · Semestre 3 · Teoria\n36\nDescendo\n36\nVentus\n37\nAnno III · Semestre 4 · Apprendimento\n39\nAnno IV\n41\nAnno IV · Semestre 1 · Teoria\n42\nConfundo\n42\nFavilla\n43\nAnno IV · Semestre 2 · Apprendimento\n45\nAnno IV · Semestre 3 · Teoria\n47\nFragmen\n47\nAnno IV · Semestre 4 · Apprendimento\n49\nAnno V\n50\nAnno V · Semestre 1 · Teoria\n51\nDepulso fortis\n51\nDiffindo\n52\nAnno V · Semestre 2 · Apprendimento\n54\nAnno V · Semestre 3 · Teoria\n56\nReparo\n56",
+      "text": "Indice del volume\nArresto momentum\n31\nColloportus\n32\nAnno III · Semestre 2 · Apprendimento\n34\nAnno III · Semestre 3 · Teoria\n36\nDescendo\n36\nVentus\n37\nAnno III · Semestre 4 · Apprendimento\n39\nAnno IV\n41\nAnno IV · Semestre 1 · Teoria\n42\nConfundo\n42\nFavilla\n44\nAnno IV · Semestre 2 · Apprendimento\n47\nAnno IV · Semestre 3 · Teoria\n49\nFragmen\n49\nAnno IV · Semestre 4 · Apprendimento\n52\nAnno V\n53\nAnno V · Semestre 1 · Teoria\n54\nDepulso fortis\n54\nDiffindo\n55\nAnno V · Semestre 2 · Apprendimento\n57\nAnno V · Semestre 3 · Teoria\n59\nReparo\n59",
       "runs": [
         [
           66,
@@ -480,7 +480,7 @@
           412,
           12,
           "e",
-          "43"
+          "44"
         ],
         [
           66,
@@ -494,7 +494,7 @@
           439,
           12,
           "e",
-          "45"
+          "47"
         ],
         [
           66,
@@ -508,7 +508,7 @@
           466,
           12,
           "e",
-          "47"
+          "49"
         ],
         [
           66,
@@ -522,7 +522,7 @@
           493,
           12,
           "e",
-          "47"
+          "49"
         ],
         [
           66,
@@ -536,7 +536,7 @@
           520,
           12,
           "e",
-          "49"
+          "52"
         ],
         [
           66,
@@ -550,7 +550,7 @@
           547,
           12,
           "e",
-          "50"
+          "53"
         ],
         [
           66,
@@ -564,7 +564,7 @@
           574,
           12,
           "e",
-          "51"
+          "54"
         ],
         [
           66,
@@ -578,7 +578,7 @@
           601,
           12,
           "e",
-          "51"
+          "54"
         ],
         [
           66,
@@ -592,7 +592,7 @@
           628,
           12,
           "e",
-          "52"
+          "55"
         ],
         [
           66,
@@ -606,7 +606,7 @@
           655,
           12,
           "e",
-          "54"
+          "57"
         ],
         [
           66,
@@ -620,7 +620,7 @@
           682,
           12,
           "e",
-          "56"
+          "59"
         ],
         [
           66,
@@ -634,7 +634,7 @@
           709,
           12,
           "e",
-          "56"
+          "59"
         ]
       ],
       "folio": "3"
@@ -642,7 +642,7 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nScorgify\n57\nAnno V · Semestre 4 · Apprendimento\n59\nAnno VI\n61\nAnno VI · Semestre 1 · Teoria\n62\nDescendo frenges\n62\nAnno VI · Semestre 2 · Apprendimento\n64\nAnno VI · Semestre 3 · Teoria\n65\nIncendio\n65\nAnno VI · Semestre 4 · Apprendimento\n67\nAnno VII\n68\nAnno VII · Semestre 1 · Teoria\n69\nSaxa surgite\n69\nAnno VII · Semestre 2 · Apprendimento\n71\nAnno VII · Semestre 3 · Teoria\n72\nAnno VII · Semestre 4 · Consolidamento\n73\nConclusione · La conoscenza che resta\n74",
+      "text": "Indice del volume\nScorgify\n60\nAnno V · Semestre 4 · Apprendimento\n62\nAnno VI\n64\nAnno VI · Semestre 1 · Teoria\n65\nDescendo frenges\n65\nAnno VI · Semestre 2 · Apprendimento\n67\nAnno VI · Semestre 3 · Teoria\n68\nIncendio\n68\nAnno VI · Semestre 4 · Apprendimento\n70\nAnno VII\n71\nAnno VII · Semestre 1 · Teoria\n72\nSaxa surgite\n72\nAnno VII · Semestre 2 · Apprendimento\n74\nAnno VII · Semestre 3 · Teoria\n75\nAnno VII · Semestre 4 · Consolidamento\n76\nConclusione · La conoscenza che resta\n77",
       "runs": [
         [
           66,
@@ -656,7 +656,7 @@
           142,
           12,
           "e",
-          "57"
+          "60"
         ],
         [
           66,
@@ -670,7 +670,7 @@
           169,
           12,
           "e",
-          "59"
+          "62"
         ],
         [
           66,
@@ -684,7 +684,7 @@
           196,
           12,
           "e",
-          "61"
+          "64"
         ],
         [
           66,
@@ -698,7 +698,7 @@
           223,
           12,
           "e",
-          "62"
+          "65"
         ],
         [
           66,
@@ -712,7 +712,7 @@
           250,
           12,
           "e",
-          "62"
+          "65"
         ],
         [
           66,
@@ -726,7 +726,7 @@
           277,
           12,
           "e",
-          "64"
+          "67"
         ],
         [
           66,
@@ -740,7 +740,7 @@
           304,
           12,
           "e",
-          "65"
+          "68"
         ],
         [
           66,
@@ -754,7 +754,7 @@
           331,
           12,
           "e",
-          "65"
+          "68"
         ],
         [
           66,
@@ -768,7 +768,7 @@
           358,
           12,
           "e",
-          "67"
+          "70"
         ],
         [
           66,
@@ -782,7 +782,7 @@
           385,
           12,
           "e",
-          "68"
+          "71"
         ],
         [
           66,
@@ -796,7 +796,7 @@
           412,
           12,
           "e",
-          "69"
+          "72"
         ],
         [
           66,
@@ -810,7 +810,7 @@
           439,
           12,
           "e",
-          "69"
+          "72"
         ],
         [
           66,
@@ -824,7 +824,7 @@
           466,
           12,
           "e",
-          "71"
+          "74"
         ],
         [
           66,
@@ -838,7 +838,7 @@
           493,
           12,
           "e",
-          "72"
+          "75"
         ],
         [
           66,
@@ -852,7 +852,7 @@
           520,
           12,
           "e",
-          "73"
+          "76"
         ],
         [
           66,
@@ -866,7 +866,7 @@
           547,
           12,
           "e",
-          "74"
+          "77"
         ]
       ],
       "folio": "4"
@@ -6284,6 +6284,210 @@
       "folio": "42"
     },
     {
+      "title": "Confundo",
+      "kind": "theory",
+      "runs": [
+        [
+          66,
+          123,
+          15.8,
+          "b",
+          "Attenzione, comprensione e risposta"
+        ],
+        [
+          66,
+          148,
+          14.5,
+          "r",
+          "Per argomentare la confusione è utile distinguere tre momenti di una situazione"
+        ],
+        [
+          66,
+          168,
+          14.5,
+          "r",
+          "ordinaria: prestare attenzione a ciò che viene detto, comprenderne il significato"
+        ],
+        [
+          66,
+          188,
+          14.5,
+          "r",
+          "e scegliere una risposta. Una difficoltà in uno di questi momenti può rendere"
+        ],
+        [
+          66,
+          208,
+          14.5,
+          "r",
+          "meno chiaro il comportamento complessivo. Questa distinzione fornisce un"
+        ],
+        [
+          66,
+          228,
+          14.5,
+          "r",
+          "linguaggio con cui discutere Confundo: invece di limitarsi a dire che il soggetto"
+        ],
+        [
+          66,
+          248,
+          14.5,
+          "r",
+          "è confuso, si può descrivere quale passaggio del compito concordato sia"
+        ],
+        [
+          66,
+          268,
+          14.5,
+          "r",
+          "diventato incerto. Il docente può chiedere alla classe di separare una domanda"
+        ],
+        [
+          66,
+          288,
+          14.5,
+          "r",
+          "non compresa da una risposta eseguita in modo diverso dal previsto. La qualità"
+        ],
+        [
+          66,
+          308,
+          14.5,
+          "r",
+          "della spiegazione dipende dalla capacità di riconoscere queste differenze."
+        ],
+        [
+          66,
+          340,
+          15.8,
+          "b",
+          "Comportamento e interpretazione"
+        ],
+        [
+          66,
+          365,
+          14.5,
+          "r",
+          "Per organizzare una dimostrazione il docente deve rendere noto il compito del"
+        ],
+        [
+          66,
+          385,
+          14.5,
+          "r",
+          "soggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per"
+        ],
+        [
+          66,
+          405,
+          14.5,
+          "r",
+          "molte ragioni; un confronto privo di riferimento iniziale rende difficile"
+        ],
+        [
+          66,
+          425,
+          14.5,
+          "r",
+          "attribuire una differenza all'esercizio. Gli allievi distingueranno quindi la"
+        ],
+        [
+          66,
+          445,
+          14.5,
+          "r",
+          "descrizione di un comportamento dal giudizio sulla condizione del compagno."
+        ],
+        [
+          66,
+          465,
+          14.5,
+          "r",
+          "Le parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione"
+        ],
+        [
+          66,
+          485,
+          14.5,
+          "r",
+          "più delimitata di una pretesa spiegazione completa di ciò che pensa. Il"
+        ],
+        [
+          66,
+          505,
+          14.5,
+          "r",
+          "confronto successivo non deve diventare un'occasione per deridere il soggetto."
+        ],
+        [
+          66,
+          537,
+          15.8,
+          "b",
+          "La relazione di un effetto poco visibile"
+        ],
+        [
+          66,
+          562,
+          14.5,
+          "r",
+          "Il quaderno registrerà le condizioni concordate, gli eventi osservati e le"
+        ],
+        [
+          66,
+          582,
+          14.5,
+          "r",
+          "indicazioni fornite dal docente. La relazione manterrà distinta l'esperienza"
+        ],
+        [
+          66,
+          602,
+          14.5,
+          "r",
+          "riferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver"
+        ],
+        [
+          66,
+          622,
+          14.5,
+          "r",
+          "seguito una singola prova non permette di stabilire una durata universale o una"
+        ],
+        [
+          66,
+          642,
+          14.5,
+          "r",
+          "gravità identica in ogni caso. L'apprendimento della formula sarà"
+        ],
+        [
+          66,
+          662,
+          14.5,
+          "r",
+          "accompagnato da questa disciplina del ragionamento. Chi comprende"
+        ],
+        [
+          66,
+          682,
+          14.5,
+          "r",
+          "Confundo deve saper spiegare anche perché il comportamento umano non"
+        ],
+        [
+          66,
+          702,
+          14.5,
+          "r",
+          "possa essere ridotto a un segno unico e infallibile dell'incantesimo."
+        ]
+      ],
+      "text": "Attenzione, comprensione e risposta\nPer argomentare la confusione è utile distinguere tre momenti di una situazione\nordinaria: prestare attenzione a ciò che viene detto, comprenderne il significato\ne scegliere una risposta. Una difficoltà in uno di questi momenti può rendere\nmeno chiaro il comportamento complessivo. Questa distinzione fornisce un\nlinguaggio con cui discutere Confundo: invece di limitarsi a dire che il soggetto\nè confuso, si può descrivere quale passaggio del compito concordato sia\ndiventato incerto. Il docente può chiedere alla classe di separare una domanda\nnon compresa da una risposta eseguita in modo diverso dal previsto. La qualità\ndella spiegazione dipende dalla capacità di riconoscere queste differenze.\nComportamento e interpretazione\nPer organizzare una dimostrazione il docente deve rendere noto il compito del\nsoggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per\nmolte ragioni; un confronto privo di riferimento iniziale rende difficile\nattribuire una differenza all'esercizio. Gli allievi distingueranno quindi la\ndescrizione di un comportamento dal giudizio sulla condizione del compagno.\nLe parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione\npiù delimitata di una pretesa spiegazione completa di ciò che pensa. Il\nconfronto successivo non deve diventare un'occasione per deridere il soggetto.\nLa relazione di un effetto poco visibile\nIl quaderno registrerà le condizioni concordate, gli eventi osservati e le\nindicazioni fornite dal docente. La relazione manterrà distinta l'esperienza\nriferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver\nseguito una singola prova non permette di stabilire una durata universale o una\ngravità identica in ogni caso. L'apprendimento della formula sarà\naccompagnato da questa disciplina del ragionamento. Chi comprende\nConfundo deve saper spiegare anche perché il comportamento umano non\npossa essere ridotto a un segno unico e infallibile dell'incantesimo.",
+      "folio": "43"
+    },
+    {
       "title": "Favilla",
       "kind": "theory",
       "runs": [
@@ -6292,193 +6496,193 @@
           123,
           15.8,
           "b",
-          "Comportamento e interpretazione"
+          "Un caso da discutere in aula"
         ],
         [
           66,
           148,
           14.5,
           "r",
-          "Per organizzare una dimostrazione il docente deve rendere noto il compito del"
+          "Si immagini una persona incaricata di ascoltare un’indicazione e poi riferirla a"
         ],
         [
           66,
           168,
           14.5,
           "r",
-          "soggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per"
+          "un compagno. Nella discussione teorica la classe ricostruisce che cosa dovesse"
         ],
         [
           66,
           188,
           14.5,
           "r",
-          "molte ragioni; un confronto privo di riferimento iniziale rende difficile"
+          "comprendere, quale risposta fosse attesa e quali elementi renderebbero incerto"
         ],
         [
           66,
           208,
           14.5,
           "r",
-          "attribuire una differenza all'esercizio. Gli allievi distingueranno quindi la"
+          "il confronto. Un’indicazione formulata male pone già un problema prima di"
         ],
         [
           66,
           228,
           14.5,
           "r",
-          "descrizione di un comportamento dal giudizio sulla condizione del compagno."
+          "qualunque incantesimo; una situazione iniziale chiara permette invece di"
         ],
         [
           66,
           248,
           14.5,
           "r",
-          "Le parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione"
+          "discutere meglio ciò che cambia nella dimostrazione. Il professore può"
         ],
         [
           66,
           268,
           14.5,
           "r",
-          "più delimitata di una pretesa spiegazione completa di ciò che pensa. Il"
+          "domandare: quali informazioni servono per parlare di confusione e quali"
         ],
         [
           66,
           288,
           14.5,
           "r",
-          "confronto successivo non deve diventare un'occasione per deridere il soggetto."
+          "possediamo davvero? La risposta deve collegare l’effetto studiato alle"
         ],
         [
           66,
-          320,
-          15.8,
-          "b",
-          "La relazione di un effetto poco visibile"
-        ],
-        [
-          66,
-          345,
+          308,
           14.5,
           "r",
-          "Il quaderno registrerà le condizioni concordate, gli eventi osservati e le"
+          "condizioni note. Questo esempio prepara un’argomentazione ordinata e insegna"
         ],
         [
           66,
-          365,
+          328,
           14.5,
           "r",
-          "indicazioni fornite dal docente. La relazione manterrà distinta l'esperienza"
+          "a spiegare una condizione del soggetto attraverso osservazioni motivate."
         ],
         [
           66,
-          385,
-          14.5,
-          "r",
-          "riferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver"
-        ],
-        [
-          66,
-          405,
-          14.5,
-          "r",
-          "seguito una singola prova non permette di stabilire una durata universale o una"
-        ],
-        [
-          66,
-          425,
-          14.5,
-          "r",
-          "gravità identica in ogni caso. L'apprendimento della formula sarà"
-        ],
-        [
-          66,
-          445,
-          14.5,
-          "r",
-          "accompagnato da questa disciplina del ragionamento. Chi comprende"
-        ],
-        [
-          66,
-          465,
-          14.5,
-          "r",
-          "Confundo deve saper spiegare anche perché il comportamento umano non"
-        ],
-        [
-          66,
-          485,
-          14.5,
-          "r",
-          "possa essere ridotto a un segno unico e infallibile dell'incantesimo."
-        ],
-        [
-          66,
-          530,
+          373,
           21,
           "b",
           "Favilla"
         ],
         [
           66,
-          567,
+          410,
           15.8,
           "b",
           "L’effetto studiato"
         ],
         [
           66,
-          592,
+          435,
           14.5,
           "r",
           "Genera una fiamma dalla bacchetta."
         ],
         [
           66,
-          624,
+          467,
           15.8,
           "b",
           "La fiamma dalla bacchetta"
         ],
         [
           66,
-          649,
+          492,
           14.5,
           "r",
           "Favilla genera una fiamma dalla bacchetta. La descrizione identifica il"
         ],
         [
           66,
-          669,
+          512,
           14.5,
           "r",
           "fenomeno e la sua origine, senza definirlo come una palla di fuoco o come"
         ],
         [
           66,
-          689,
+          532,
           14.5,
           "r",
           "l'incendio di una persona. Il confronto con le formule precedenti deve rispettare"
         ],
         [
           66,
-          709,
+          552,
           14.5,
           "r",
           "queste differenze. L'allievo può riconoscere un elemento comune, la fiamma,"
         ],
         [
           66,
-          729,
+          572,
           14.5,
           "r",
           "conservando però il modo specifico in cui ciascun effetto è descritto. La teoria"
+        ],
+        [
+          66,
+          592,
+          14.5,
+          "r",
+          "del quarto anno insegna a non cancellare la precisione delle singole formule"
+        ],
+        [
+          66,
+          612,
+          14.5,
+          "r",
+          "dentro una categoria troppo generica."
+        ],
+        [
+          66,
+          644,
+          15.8,
+          "b",
+          "Origine, manifestazione e conseguenza"
+        ],
+        [
+          66,
+          669,
+          14.5,
+          "r",
+          "La spiegazione di Favilla può essere organizzata intorno a tre riferimenti: il"
+        ],
+        [
+          66,
+          689,
+          14.5,
+          "r",
+          "punto da cui la fiamma viene generata, la manifestazione riconoscibile e ciò"
+        ],
+        [
+          66,
+          709,
+          14.5,
+          "r",
+          "che viene osservato successivamente nell’ambiente. L’origine dalla bacchetta"
+        ],
+        [
+          66,
+          729,
+          14.5,
+          "r",
+          "appartiene alla definizione della formula. La descrizione della fiamma riguarda"
         ]
       ],
-      "text": "Comportamento e interpretazione\nPer organizzare una dimostrazione il docente deve rendere noto il compito del\nsoggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per\nmolte ragioni; un confronto privo di riferimento iniziale rende difficile\nattribuire una differenza all'esercizio. Gli allievi distingueranno quindi la\ndescrizione di un comportamento dal giudizio sulla condizione del compagno.\nLe parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione\npiù delimitata di una pretesa spiegazione completa di ciò che pensa. Il\nconfronto successivo non deve diventare un'occasione per deridere il soggetto.\nLa relazione di un effetto poco visibile\nIl quaderno registrerà le condizioni concordate, gli eventi osservati e le\nindicazioni fornite dal docente. La relazione manterrà distinta l'esperienza\nriferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver\nseguito una singola prova non permette di stabilire una durata universale o una\ngravità identica in ogni caso. L'apprendimento della formula sarà\naccompagnato da questa disciplina del ragionamento. Chi comprende\nConfundo deve saper spiegare anche perché il comportamento umano non\npossa essere ridotto a un segno unico e infallibile dell'incantesimo.\nFavilla\nL’effetto studiato\nGenera una fiamma dalla bacchetta.\nLa fiamma dalla bacchetta\nFavilla genera una fiamma dalla bacchetta. La descrizione identifica il\nfenomeno e la sua origine, senza definirlo come una palla di fuoco o come\nl'incendio di una persona. Il confronto con le formule precedenti deve rispettare\nqueste differenze. L'allievo può riconoscere un elemento comune, la fiamma,\nconservando però il modo specifico in cui ciascun effetto è descritto. La teoria",
-      "folio": "43"
+      "text": "Un caso da discutere in aula\nSi immagini una persona incaricata di ascoltare un’indicazione e poi riferirla a\nun compagno. Nella discussione teorica la classe ricostruisce che cosa dovesse\ncomprendere, quale risposta fosse attesa e quali elementi renderebbero incerto\nil confronto. Un’indicazione formulata male pone già un problema prima di\nqualunque incantesimo; una situazione iniziale chiara permette invece di\ndiscutere meglio ciò che cambia nella dimostrazione. Il professore può\ndomandare: quali informazioni servono per parlare di confusione e quali\npossediamo davvero? La risposta deve collegare l’effetto studiato alle\ncondizioni note. Questo esempio prepara un’argomentazione ordinata e insegna\na spiegare una condizione del soggetto attraverso osservazioni motivate.\nFavilla\nL’effetto studiato\nGenera una fiamma dalla bacchetta.\nLa fiamma dalla bacchetta\nFavilla genera una fiamma dalla bacchetta. La descrizione identifica il\nfenomeno e la sua origine, senza definirlo come una palla di fuoco o come\nl'incendio di una persona. Il confronto con le formule precedenti deve rispettare\nqueste differenze. L'allievo può riconoscere un elemento comune, la fiamma,\nconservando però il modo specifico in cui ciascun effetto è descritto. La teoria\ndel quarto anno insegna a non cancellare la precisione delle singole formule\ndentro una categoria troppo generica.\nOrigine, manifestazione e conseguenza\nLa spiegazione di Favilla può essere organizzata intorno a tre riferimenti: il\npunto da cui la fiamma viene generata, la manifestazione riconoscibile e ciò\nche viene osservato successivamente nell’ambiente. L’origine dalla bacchetta\nappartiene alla definizione della formula. La descrizione della fiamma riguarda",
+      "folio": "44"
     },
     {
       "title": "Favilla",
@@ -6489,151 +6693,264 @@
           123,
           14.5,
           "r",
-          "del quarto anno insegna a non cancellare la precisione delle singole formule"
+          "invece ciò che gli allievi riescono a seguire durante la prova. Gli eventi"
         ],
         [
           66,
           143,
           14.5,
           "r",
-          "dentro una categoria troppo generica."
+          "successivi richiedono un racconto distinto, perché sapere dove un fenomeno"
         ],
         [
           66,
-          175,
+          163,
+          14.5,
+          "r",
+          "comincia non equivale ad averne osservato ogni conseguenza. Questa struttura"
+        ],
+        [
+          66,
+          183,
+          14.5,
+          "r",
+          "permette al docente di sviluppare il ragionamento in più passaggi e allo"
+        ],
+        [
+          66,
+          203,
+          14.5,
+          "r",
+          "studente di conservare un ordine anche quando la manifestazione cattura subito"
+        ],
+        [
+          66,
+          223,
+          14.5,
+          "r",
+          "l’attenzione."
+        ],
+        [
+          66,
+          255,
           15.8,
           "b",
           "Seguire una manifestazione"
         ],
         [
           66,
-          200,
+          280,
           14.5,
           "r",
           "Nella dimostrazione il docente farà osservare il punto di origine e la presenza"
         ],
         [
           66,
-          220,
+          300,
           14.5,
           "r",
           "della fiamma, precisando lo svolgimento dell'esercizio. Il libro non attribuisce"
         ],
         [
           66,
-          240,
+          320,
           14.5,
           "r",
           "dimensioni, durata o capacità particolari non definite. L'allievo deve"
         ],
         [
           66,
-          260,
+          340,
           14.5,
           "r",
           "distinguere ciò che riguarda l'incantesimo da ciò che deriva dall'ambiente: la"
         ],
         [
           66,
-          280,
+          360,
           14.5,
           "r",
           "posizione dei materiali, la disponibilità dello spazio e l'attenzione dei compagni"
         ],
         [
           66,
-          300,
+          380,
           14.5,
           "r",
           "sono condizioni della prova. Una buona preparazione non è una lista rituale di"
         ],
         [
           66,
-          320,
+          400,
           14.5,
           "r",
           "gesti, ma una spiegazione del motivo per cui l'effetto possa essere osservato"
         ],
         [
           66,
-          340,
+          420,
           14.5,
           "r",
           "con chiarezza."
         ],
         [
           66,
-          372,
+          452,
           15.8,
           "b",
           "La specificità nell'uso delle parole"
         ],
         [
           66,
-          397,
+          477,
           14.5,
           "r",
           "Il docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco,"
         ],
         [
           66,
-          417,
+          497,
           14.5,
           "r",
           "persona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a"
         ],
         [
           66,
-          437,
+          517,
           14.5,
           "r",
           "Favilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo"
         ],
         [
           66,
-          457,
+          537,
           14.5,
           "r",
           "esercizio rende visibile il valore della classificazione. Nella pratica successiva"
         ],
         [
           66,
-          477,
+          557,
           14.5,
           "r",
           "il resoconto deve mantenere la medesima precisione: origine, manifestazione"
         ],
         [
           66,
-          497,
+          577,
           14.5,
           "r",
           "ed eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal"
         ],
         [
           66,
-          517,
+          597,
           14.5,
           "r",
           "fatto che la fiamma ricordi un'altra formula. La comprensione consiste nel"
         ],
         [
           66,
-          537,
+          617,
           14.5,
           "r",
           "saper usare una distinzione anche quando le immagini esteriori potrebbero"
         ],
         [
           66,
-          557,
+          637,
           14.5,
           "r",
           "indurre a confonderla."
         ]
       ],
-      "text": "del quarto anno insegna a non cancellare la precisione delle singole formule\ndentro una categoria troppo generica.\nSeguire una manifestazione\nNella dimostrazione il docente farà osservare il punto di origine e la presenza\ndella fiamma, precisando lo svolgimento dell'esercizio. Il libro non attribuisce\ndimensioni, durata o capacità particolari non definite. L'allievo deve\ndistinguere ciò che riguarda l'incantesimo da ciò che deriva dall'ambiente: la\nposizione dei materiali, la disponibilità dello spazio e l'attenzione dei compagni\nsono condizioni della prova. Una buona preparazione non è una lista rituale di\ngesti, ma una spiegazione del motivo per cui l'effetto possa essere osservato\ncon chiarezza.\nLa specificità nell'uso delle parole\nIl docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco,\npersona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a\nFavilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo\nesercizio rende visibile il valore della classificazione. Nella pratica successiva\nil resoconto deve mantenere la medesima precisione: origine, manifestazione\ned eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal\nfatto che la fiamma ricordi un'altra formula. La comprensione consiste nel\nsaper usare una distinzione anche quando le immagini esteriori potrebbero\nindurre a confonderla.",
-      "folio": "44"
+      "text": "invece ciò che gli allievi riescono a seguire durante la prova. Gli eventi\nsuccessivi richiedono un racconto distinto, perché sapere dove un fenomeno\ncomincia non equivale ad averne osservato ogni conseguenza. Questa struttura\npermette al docente di sviluppare il ragionamento in più passaggi e allo\nstudente di conservare un ordine anche quando la manifestazione cattura subito\nl’attenzione.\nSeguire una manifestazione\nNella dimostrazione il docente farà osservare il punto di origine e la presenza\ndella fiamma, precisando lo svolgimento dell'esercizio. Il libro non attribuisce\ndimensioni, durata o capacità particolari non definite. L'allievo deve\ndistinguere ciò che riguarda l'incantesimo da ciò che deriva dall'ambiente: la\nposizione dei materiali, la disponibilità dello spazio e l'attenzione dei compagni\nsono condizioni della prova. Una buona preparazione non è una lista rituale di\ngesti, ma una spiegazione del motivo per cui l'effetto possa essere osservato\ncon chiarezza.\nLa specificità nell'uso delle parole\nIl docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco,\npersona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a\nFavilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo\nesercizio rende visibile il valore della classificazione. Nella pratica successiva\nil resoconto deve mantenere la medesima precisione: origine, manifestazione\ned eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal\nfatto che la fiamma ricordi un'altra formula. La comprensione consiste nel\nsaper usare una distinzione anche quando le immagini esteriori potrebbero\nindurre a confonderla.",
+      "folio": "45"
+    },
+    {
+      "title": "Favilla",
+      "kind": "theory",
+      "runs": [
+        [
+          66,
+          123,
+          15.8,
+          "b",
+          "La differenza fra categoria e formula"
+        ],
+        [
+          66,
+          148,
+          14.5,
+          "r",
+          "Le formule che richiamano il fuoco possono essere riunite per un confronto, ma"
+        ],
+        [
+          66,
+          168,
+          14.5,
+          "r",
+          "ciascuna mantiene la propria descrizione. Favilla viene riconosciuta dalla"
+        ],
+        [
+          66,
+          188,
+          14.5,
+          "r",
+          "fiamma generata dalla bacchetta; il fatto di discutere un elemento comune non"
+        ],
+        [
+          66,
+          208,
+          14.5,
+          "r",
+          "basta a spiegare allo stesso modo gli altri incantesimi. Un esercizio teorico"
+        ],
+        [
+          66,
+          228,
+          14.5,
+          "r",
+          "consiste nel partire dalla definizione di Favilla e chiedere quali parole siano"
+        ],
+        [
+          66,
+          248,
+          14.5,
+          "r",
+          "indispensabili per identificarla. La classe può poi confrontare una descrizione"
+        ],
+        [
+          66,
+          268,
+          14.5,
+          "r",
+          "precisa con una generica, come “è apparso del fuoco”, e spiegare quali"
+        ],
+        [
+          66,
+          288,
+          14.5,
+          "r",
+          "informazioni la seconda abbia perso. Il professore dispone così di un"
+        ],
+        [
+          66,
+          308,
+          14.5,
+          "r",
+          "argomento per illustrare il valore delle categorie: aiutano a ordinare lo studio"
+        ],
+        [
+          66,
+          328,
+          14.5,
+          "r",
+          "quando conservano le differenze fra le singole formule."
+        ]
+      ],
+      "text": "La differenza fra categoria e formula\nLe formule che richiamano il fuoco possono essere riunite per un confronto, ma\nciascuna mantiene la propria descrizione. Favilla viene riconosciuta dalla\nfiamma generata dalla bacchetta; il fatto di discutere un elemento comune non\nbasta a spiegare allo stesso modo gli altri incantesimi. Un esercizio teorico\nconsiste nel partire dalla definizione di Favilla e chiedere quali parole siano\nindispensabili per identificarla. La classe può poi confrontare una descrizione\nprecisa con una generica, come “è apparso del fuoco”, e spiegare quali\ninformazioni la seconda abbia perso. Il professore dispone così di un\nargomento per illustrare il valore delle categorie: aiutano a ordinare lo studio\nquando conservano le differenze fra le singole formule.",
+      "folio": "46"
     },
     {
       "title": "Anno IV · Semestre 2 · Apprendimento",
@@ -6830,7 +7147,7 @@
         ]
       ],
       "text": "Anno IV · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Confundo, Favilla. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Confundo\nSegui il compito concordato per la persona coinvolta nella dimostrazione e\ndescrivi i comportamenti osservati. Mantieni distinta l’esperienza riferita dal\nsoggetto ed evita di trattare un singolo errore come prova completa della sua\ncondizione.\nLa prova di Favilla\nSegui l’origine della fiamma dalla bacchetta. Spiega in che cosa questa\ndescrizione differisca da una palla di fuoco e dall’incendio della persona,\nconservando la specificità della formula anche nel confronto.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
-      "folio": "45"
+      "folio": "47"
     },
     {
       "title": "Anno IV · Semestre 2 · Apprendimento",
@@ -6859,7 +7176,7 @@
         ]
       ],
       "text": "successivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "46"
+      "folio": "48"
     },
     {
       "title": "Fragmen",
@@ -7028,7 +7345,7 @@
         ]
       ],
       "text": "Anno IV · Semestre 3 · Teoria\nIl colpo esplosivo leggero\nLa seconda settimana è dedicata a Fragmen. Il risultato viene studiato come\ncolpo esplosivo leggero, conservando entrambe le parti della descrizione. La\nqualificazione non equivale a un’assenza di conseguenze e non assegna una\nmisura universale all’effetto. Il docente farà distinguere l’azione dal solo\nrumore e dalle impressioni degli osservatori, preparando una dimostrazione\nleggibile. Nella quarta lezione l’apprendimento pratico sarà confrontato con la\nspiegazione iniziale. Il quaderno dovrà conservare il bersaglio dell’esercizio, le\ncondizioni predisposte e il risultato effettivamente seguito, senza trasformare\nuna singola prova in una regola valida per ogni situazione.\nFragmen\nL’effetto studiato\nProduce un colpo esplosivo leggero.\nIl colpo esplosivo leggero\nFragmen produce un colpo esplosivo leggero. L'aggettivo 'leggero' appartiene\nalla descrizione relativa dell'effetto e non equivale a un'assenza di\nconseguenze. La teoria deve conservare sia la natura esplosiva sia la\nqualificazione, senza trasformare quest'ultima in una misura universale. Lo\nstudente impara così a leggere una descrizione composta: non è sufficiente\nriconoscere soltanto il colpo o soltanto l'esplosione. La formula viene studiata\nnella sua interezza, con un bersaglio dimostrativo e condizioni definite dal\ndocente.",
-      "folio": "47"
+      "folio": "49"
     },
     {
       "title": "Fragmen",
@@ -7039,130 +7356,285 @@
           123,
           15.8,
           "b",
-          "La scena dell'esplosione"
+          "Il carattere brusco dell’evento"
         ],
         [
           66,
           148,
           14.5,
           "r",
-          "Un fenomeno esplosivo non si comprende considerando soltanto il punto che"
+          "Il carattere esplosivo del colpo richiede attenzione all’ordine degli eventi. In"
         ],
         [
           66,
           168,
           14.5,
           "r",
-          "attira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che"
+          "una manifestazione brusca lo spettatore può ricordare soprattutto l’impressione"
         ],
         [
           66,
           188,
           14.5,
           "r",
-          "circonda la dimostrazione è parte della preparazione. Questo non autorizza a"
+          "finale e perdere la distinzione fra ciò che precede il colpo, il momento"
         ],
         [
           66,
           208,
           14.5,
           "r",
-          "inventare un'estensione fissa dell'effetto: richiede semplicemente di rendere"
+          "dell’effetto e quanto accade dopo. La teoria insegna a ricostruire questi"
         ],
         [
           66,
           228,
           14.5,
           "r",
-          "esplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che"
+          "passaggi senza affidare l’intera spiegazione al rumore o alla sorpresa. Il"
         ],
         [
           66,
           248,
           14.5,
           "r",
-          "hanno riconosciuto senza completare l'evento con particolari non visti. Il"
+          "docente può chiedere alla classe di raccontare la stessa dimostrazione in ordine"
         ],
         [
           66,
           268,
           14.5,
           "r",
-          "rumore, da solo, non costituisce una descrizione completa del colpo esplosivo e"
+          "cronologico e poi di individuare il punto in cui viene riconosciuto il colpo."
         ],
         [
           66,
           288,
           14.5,
           "r",
-          "non misura ogni conseguenza."
+          "Questo lavoro rende più chiaro che cosa venga effettivamente attribuito a"
         ],
         [
           66,
-          320,
-          15.8,
-          "b",
-          "La leggerezza come termine da spiegare"
-        ],
-        [
-          66,
-          345,
+          308,
           14.5,
           "r",
-          "Se il docente chiede perché il colpo venga definito leggero, l'allievo deve"
+          "Fragmen e quale parte del racconto riguardi le condizioni dell’ambiente."
+        ],
+        [
+          66,
+          340,
+          15.8,
+          "b",
+          "La scena dell'esplosione"
         ],
         [
           66,
           365,
           14.5,
           "r",
-          "riferirsi alla descrizione del corso e alle condizioni del confronto"
+          "Un fenomeno esplosivo non si comprende considerando soltanto il punto che"
         ],
         [
           66,
           385,
           14.5,
           "r",
-          "eventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o"
+          "attira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che"
         ],
         [
           66,
           405,
           14.5,
           "r",
-          "che tutti i bersagli reagiscano allo stesso modo. La relazione della pratica"
+          "circonda la dimostrazione è parte della preparazione. Questo non autorizza a"
         ],
         [
           66,
           425,
           14.5,
           "r",
-          "indicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le"
+          "inventare un'estensione fissa dell'effetto: richiede semplicemente di rendere"
         ],
         [
           66,
           445,
           14.5,
           "r",
-          "osservazioni dalle valutazioni comparative. Questo rigore prepara lo studio"
+          "esplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che"
         ],
         [
           66,
           465,
           14.5,
           "r",
-          "successivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere"
+          "hanno riconosciuto senza completare l'evento con particolari non visti. Il"
         ],
         [
           66,
           485,
           14.5,
           "r",
+          "rumore, da solo, non costituisce una descrizione completa del colpo esplosivo e"
+        ],
+        [
+          66,
+          505,
+          14.5,
+          "r",
+          "non misura ogni conseguenza."
+        ],
+        [
+          66,
+          537,
+          15.8,
+          "b",
+          "La leggerezza come termine da spiegare"
+        ],
+        [
+          66,
+          562,
+          14.5,
+          "r",
+          "Se il docente chiede perché il colpo venga definito leggero, l'allievo deve"
+        ],
+        [
+          66,
+          582,
+          14.5,
+          "r",
+          "riferirsi alla descrizione del corso e alle condizioni del confronto"
+        ],
+        [
+          66,
+          602,
+          14.5,
+          "r",
+          "eventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o"
+        ],
+        [
+          66,
+          622,
+          14.5,
+          "r",
+          "che tutti i bersagli reagiscano allo stesso modo. La relazione della pratica"
+        ],
+        [
+          66,
+          642,
+          14.5,
+          "r",
+          "indicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le"
+        ],
+        [
+          66,
+          662,
+          14.5,
+          "r",
+          "osservazioni dalle valutazioni comparative. Questo rigore prepara lo studio"
+        ],
+        [
+          66,
+          682,
+          14.5,
+          "r",
+          "successivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere"
+        ],
+        [
+          66,
+          702,
+          14.5,
+          "r",
           "spiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'."
         ]
       ],
-      "text": "La scena dell'esplosione\nUn fenomeno esplosivo non si comprende considerando soltanto il punto che\nattira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che\ncirconda la dimostrazione è parte della preparazione. Questo non autorizza a\ninventare un'estensione fissa dell'effetto: richiede semplicemente di rendere\nesplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che\nhanno riconosciuto senza completare l'evento con particolari non visti. Il\nrumore, da solo, non costituisce una descrizione completa del colpo esplosivo e\nnon misura ogni conseguenza.\nLa leggerezza come termine da spiegare\nSe il docente chiede perché il colpo venga definito leggero, l'allievo deve\nriferirsi alla descrizione del corso e alle condizioni del confronto\neventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o\nche tutti i bersagli reagiscano allo stesso modo. La relazione della pratica\nindicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le\nosservazioni dalle valutazioni comparative. Questo rigore prepara lo studio\nsuccessivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere\nspiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'.",
-      "folio": "48"
+      "text": "Il carattere brusco dell’evento\nIl carattere esplosivo del colpo richiede attenzione all’ordine degli eventi. In\nuna manifestazione brusca lo spettatore può ricordare soprattutto l’impressione\nfinale e perdere la distinzione fra ciò che precede il colpo, il momento\ndell’effetto e quanto accade dopo. La teoria insegna a ricostruire questi\npassaggi senza affidare l’intera spiegazione al rumore o alla sorpresa. Il\ndocente può chiedere alla classe di raccontare la stessa dimostrazione in ordine\ncronologico e poi di individuare il punto in cui viene riconosciuto il colpo.\nQuesto lavoro rende più chiaro che cosa venga effettivamente attribuito a\nFragmen e quale parte del racconto riguardi le condizioni dell’ambiente.\nLa scena dell'esplosione\nUn fenomeno esplosivo non si comprende considerando soltanto il punto che\nattira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che\ncirconda la dimostrazione è parte della preparazione. Questo non autorizza a\ninventare un'estensione fissa dell'effetto: richiede semplicemente di rendere\nesplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che\nhanno riconosciuto senza completare l'evento con particolari non visti. Il\nrumore, da solo, non costituisce una descrizione completa del colpo esplosivo e\nnon misura ogni conseguenza.\nLa leggerezza come termine da spiegare\nSe il docente chiede perché il colpo venga definito leggero, l'allievo deve\nriferirsi alla descrizione del corso e alle condizioni del confronto\neventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o\nche tutti i bersagli reagiscano allo stesso modo. La relazione della pratica\nindicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le\nosservazioni dalle valutazioni comparative. Questo rigore prepara lo studio\nsuccessivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere\nspiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'.",
+      "folio": "50"
+    },
+    {
+      "title": "Fragmen",
+      "kind": "theory",
+      "runs": [
+        [
+          66,
+          123,
+          15.8,
+          "b",
+          "Un confronto che renda utile la definizione"
+        ],
+        [
+          66,
+          148,
+          14.5,
+          "r",
+          "Per spiegare la qualificazione di colpo leggero è importante dichiarare il"
+        ],
+        [
+          66,
+          168,
+          14.5,
+          "r",
+          "riferimento del confronto, quando il docente ne propone uno. Il numero di"
+        ],
+        [
+          66,
+          188,
+          14.5,
+          "r",
+          "oggetti mossi o l’impressione degli spettatori possono cambiare anche perché"
+        ],
+        [
+          66,
+          208,
+          14.5,
+          "r",
+          "cambia la situazione: una disposizione diversa del materiale rende diverso ciò"
+        ],
+        [
+          66,
+          228,
+          14.5,
+          "r",
+          "che si nota. La classe deve quindi chiedersi quali condizioni siano comparabili"
+        ],
+        [
+          66,
+          248,
+          14.5,
+          "r",
+          "prima di formulare un giudizio sull’effetto. Il professore può presentare due"
+        ],
+        [
+          66,
+          268,
+          14.5,
+          "r",
+          "resoconti e domandare quale consenta una conclusione meglio motivata."
+        ],
+        [
+          66,
+          288,
+          14.5,
+          "r",
+          "L’argomentazione dovrà conservare insieme la natura esplosiva del colpo e la"
+        ],
+        [
+          66,
+          308,
+          14.5,
+          "r",
+          "sua qualificazione, collegandole al caso studiato senza trasformare una singola"
+        ],
+        [
+          66,
+          328,
+          14.5,
+          "r",
+          "osservazione in una misura universale."
+        ]
+      ],
+      "text": "Un confronto che renda utile la definizione\nPer spiegare la qualificazione di colpo leggero è importante dichiarare il\nriferimento del confronto, quando il docente ne propone uno. Il numero di\noggetti mossi o l’impressione degli spettatori possono cambiare anche perché\ncambia la situazione: una disposizione diversa del materiale rende diverso ciò\nche si nota. La classe deve quindi chiedersi quali condizioni siano comparabili\nprima di formulare un giudizio sull’effetto. Il professore può presentare due\nresoconti e domandare quale consenta una conclusione meglio motivata.\nL’argomentazione dovrà conservare insieme la natura esplosiva del colpo e la\nsua qualificazione, collegandole al caso studiato senza trasformare una singola\nosservazione in una misura universale.",
+      "folio": "51"
     },
     {
       "title": "Anno IV · Semestre 4 · Apprendimento",
@@ -7345,7 +7817,7 @@
         ]
       ],
       "text": "Anno IV · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fragmen. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Fragmen\nRiconosci il colpo esplosivo leggero nella prova predisposta. Spiega perché la\nqualificazione non equivalga all’assenza di conseguenze e perché un rumore\nisolato non costituisca una descrizione completa dell’effetto.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "49"
+      "folio": "52"
     },
     {
       "title": "Anno V",
@@ -7358,7 +7830,7 @@
         "Scorgify"
       ],
       "text": "Anno V\nDepulso fortis\nDiffindo\nReparo\nScorgify",
-      "folio": "50"
+      "folio": "53"
     },
     {
       "title": "Depulso fortis",
@@ -7548,7 +8020,7 @@
         ]
       ],
       "text": "Anno V · Semestre 1 · Teoria\nPotenziare, tagliare, riparare, pulire\nIl quinto anno studia funzioni molto diverse. Depulso fortis approfondisce una\nrelazione con la repulsione già nota; Diffindo introduce il taglio rapido. Reparo\ne Scorgify permettono poi di distinguere riparazione e pulizia. La teoria chiede\ndi riconoscere il tipo di trasformazione della situazione, senza raggruppare tutti\ngli effetti sotto la generica idea di un oggetto modificato. Un oggetto può\ncambiare posizione, essere tagliato, essere riparato o essere pulito: sono\ndomande differenti e richiedono criteri di confronto pertinenti.\nDepulso fortis\nL’effetto studiato\nProduce un’onda d’urto più forte di Depulso.\nIl confronto con Depulso\nDepulso fortis è descritto come un'onda d'urto più forte di Depulso. Il rapporto\ncon la formula precedente è quindi parte esplicita dello studio, ma va\ninterpretato con attenzione: una maggiore intensità dichiarata non fornisce da\nsola una misura di ogni conseguenza. Il termine 'onda d'urto' richiede di\nconsiderare l'azione come un fenomeno da descrivere nel suo insieme, senza\ninventare estensione, numero di bersagli o distanze. Lo studente deve anzitutto\nricordare che cosa ha appreso sulla repulsione e distinguere quel fondamento\ndalla nuova descrizione.\nChe cosa significa confrontare\nUn confronto sensato richiede condizioni dichiarate. Due dimostrazioni\neseguite su bersagli diversi, in ambienti diversi e con obiettivi diversi non\npermettono di attribuire ogni differenza alla sola formula. Il docente potrà far\ndiscutere come rendere leggibili le prove senza ricercare deliberatamente il",
-      "folio": "51"
+      "folio": "54"
     },
     {
       "title": "Diffindo",
@@ -7738,7 +8210,7 @@
         ]
       ],
       "text": "risultato più appariscente. L'allievo deve saper spiegare che 'più forte' è una\nrelazione, non una licenza a moltiplicare senza limite le capacità attribuite\nall'incantesimo. Anche la direzione dell'azione e lo spazio interessato devono\nessere oggetto di attenzione preliminare.\nLo studio di una variante\nLa preparazione avanzata comincia da una domanda di continuità: quale parte\ndella conoscenza precedente resta pertinente? Nel caso di Depulso fortis\nrimane essenziale osservare l'allontanamento e considerare ciò che si trova\noltre la zona della dimostrazione. La seconda domanda riguarda ciò che deve\nessere appreso di nuovo: riconoscere l'onda d'urto secondo le indicazioni del\ndocente. La trattazione non assegna valori numerici né caratteristiche non\ndescritte. Prima della pratica l'allievo presenterà un confronto ragionato con\nDepulso e indicherà con chiarezza quali aspetti non possono essere stabiliti\nsoltanto dal nome della variante.\nDiffindo\nL’effetto studiato\nProduce un taglio rapido.\nLa specificità del taglio\nDiffindo produce un taglio rapido. La parola 'taglio' distingue questa azione da\nuna spinta, da una chiusura o da una semplice variazione di colore. Lo studio\ndeve quindi concentrarsi sul riconoscimento di una separazione prodotta nel\nmateriale scelto per l'esercizio. La rapidità descritta rende particolarmente\nimportante la preparazione precedente: un risultato veloce non lascia spazio a\ncorreggere verbalmente un obiettivo formulato male mentre la dimostrazione è\ngià in corso. L'allievo deve poter indicare con precisione il bersaglio e la parte\nsu cui si intende osservare l'effetto.",
-      "folio": "52"
+      "folio": "55"
     },
     {
       "title": "Diffindo",
@@ -7872,7 +8344,7 @@
         ]
       ],
       "text": "Materiale, disposizione e osservazione\nPer rendere leggibile una prova di taglio il docente predispone un materiale\ndimostrativo e ne fa descrivere la condizione iniziale. Un oggetto già separato,\nlesionato o nascosto alla vista rende meno chiaro il confronto. Lo studio non\nautorizza a dedurre quali materiali siano sempre tagliabili, né a promettere un\nrisultato identico in qualunque circostanza. La disposizione dell'oggetto e la\npresenza di ciò che gli sta vicino vanno considerate prima dell'esecuzione. In\nquesto modo il bersaglio non diventa un punto astratto, separato dall'ambiente\nin cui l'azione viene svolta.\nPrecisione prima della velocità\nLa qualità dell'esercizio non si misura soltanto dalla rapidità. Un taglio ottenuto\nin una parte diversa da quella indicata dimostra una differenza fra intenzione e\nrisultato che deve essere discussa, anche se l'effetto è evidente. La relazione\ndescriva dove si trovava il materiale, quale parte era stata scelta e che cosa è\nstato osservato dopo la prova. Non si useranno persone come mezzi per rendere\npiù convincente la dimostrazione. Il principio didattico è imparare a formulare\nun obiettivo delimitato e a valutarne l'esito con lo stesso rigore con cui si\nriconosce la natura dell'effetto.",
-      "folio": "53"
+      "folio": "56"
     },
     {
       "title": "Anno V · Semestre 2 · Apprendimento",
@@ -8069,7 +8541,7 @@
         ]
       ],
       "text": "Anno V · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Depulso fortis,\nDiffindo. Il docente presenta le formule una alla volta, richiamandone l’effetto\ne precisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Depulso fortis\nRiprendi la descrizione di Depulso e indica quali condizioni del confronto\nsiano state precisate dal docente. Nella dimostrazione riconosci l’onda d’urto\nsenza assegnarle misure non dichiarate. Motiva ogni giudizio comparativo con\nun riferimento esplicito.\nLa prova di Diffindo\nDescrivi il materiale dimostrativo e la parte indicata prima dell’esecuzione.\nDopo la prova confronta la separazione osservata con l’obiettivo iniziale.\nDistingui la rapidità del risultato dalla precisione della scelta.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
-      "folio": "54"
+      "folio": "57"
     },
     {
       "title": "Anno V · Semestre 2 · Apprendimento",
@@ -8098,7 +8570,7 @@
         ]
       ],
       "text": "successivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "55"
+      "folio": "58"
     },
     {
       "title": "Reparo",
@@ -8288,7 +8760,7 @@
         ]
       ],
       "text": "Anno V · Semestre 3 · Teoria\nL'aspetto finale non racconta tutto\nNella prima settimana si affrontano potenziamento e taglio; nella seconda\nriparazione e pulizia. Il percorso rende evidente che una valutazione non può\nbasarsi soltanto sulla soddisfazione davanti al risultato. Un oggetto diverso non\nè per questo riparato; un oggetto pulito non dimostra l'assenza di un danno. Lo\nstudente deve conservare il problema iniziale nella relazione e confrontarlo con\nciò che è stato verificato. Il docente richiederà spiegazioni che distinguano\nfunzione, aspetto e interpretazione, preparando così il ragionamento dei corsi\npiù avanzati.\nReparo\nL’effetto studiato\nRipara gli oggetti.\nChe cosa significa riparare\nReparo ripara gli oggetti. Per studiarne l'effetto è necessario conoscere almeno\nla differenza fra la condizione danneggiata e quella che si intende riconoscere\ncome riparata. Senza questo confronto lo studente rischia di considerare\nriuscita una prova soltanto perché l'oggetto appare diverso. La teoria non\npresenta la formula come una soluzione universale a ogni mancanza o a ogni\ndeterioramento immaginabile: la descrizione indica una funzione, mentre il\ngiudizio su una dimostrazione richiede un oggetto determinato e una\ncondizione iniziale osservabile.\nAspetto e funzione\nUn oggetto può essere descritto da ciò che si vede e dall'uso per cui viene\nriconosciuto. Questi due piani non coincidono sempre. Un allievo che guarda\nsoltanto l'esterno potrebbe trascurare una parte dell'oggetto; uno che dichiara di",
-      "folio": "56"
+      "folio": "59"
     },
     {
       "title": "Scorgify",
@@ -8485,7 +8957,7 @@
         ]
       ],
       "text": "averne recuperato la funzione deve spiegare come lo ha verificato. Il docente\nstabilirà quali osservazioni siano pertinenti all'esercizio e quali verifiche\npossano essere eseguite. Non occorre attribuire a Reparo proprietà nascoste per\naffrontare il problema: basta imparare a confrontare un'affermazione di\nriparazione con ciò che effettivamente si può osservare.\nLa memoria dell'oggetto\nPrima della prova è utile descrivere l'oggetto senza affidarsi alla sola\nimpressione finale. Disegni, appunti e indicazioni sulle parti visibili permettono\ndi conservare un riferimento. Dopo l'esecuzione questi materiali aiutano a\ndistinguere il risultato dalla soddisfazione di averlo ottenuto. Una relazione\naccurata può riconoscere un miglioramento senza sostenere più di quanto sia\nstato verificato. La pratica insegna pertanto anche una forma di modestia\nconoscitiva: riparare un oggetto nell'esercizio assegnato non significa aver\ndimostrato che qualunque oggetto, in qualunque condizione, possa essere\nricondotto a ogni stato desiderato.\nScorgify\nL’effetto studiato\nÈ un incantesimo di pulizia.\nPulizia e riconoscimento dell'oggetto\nScorgify è un incantesimo di pulizia. La semplicità di questa definizione non\nelimina la necessità di comprendere l'oggetto dell'intervento. Pulire significa\nagire su una condizione che viene riconosciuta come sporco, conservando un\nriferimento a ciò che si sta trattando. La teoria insegna quindi a distinguere un\ndeposito superficiale, un colore proprio del materiale e un danno. Non si\nattribuiranno alla formula capacità di riparazione soltanto perché un oggetto\npulito appare migliore, né si chiamerà sporco tutto ciò che non corrisponde al\ngusto dell'osservatore.",
-      "folio": "57"
+      "folio": "60"
     },
     {
       "title": "Scorgify",
@@ -8626,7 +9098,7 @@
         ]
       ],
       "text": "Definire il risultato atteso\nIl docente farà descrivere la superficie prima dell'esecuzione e chiederà quale\ncambiamento debba essere osservato. Questo passaggio consente di riconoscere\nse lo studente ha compreso l'operazione o se cerca soltanto un aspetto più\ngradevole. Un oggetto decorato offre, sul piano teorico, un confronto utile: la\ndecorazione e il deposito da rimuovere devono essere distinti nella descrizione\niniziale. La trattazione non promette il medesimo risultato su ogni sostanza o\nmateriale. Insegna a non sostituire l'analisi del bersaglio con una fiducia\ngenerica nel nome dell'incantesimo.\nConfronto con la riparazione\nScorgify e Reparo possono entrambe cambiare l'aspetto di un oggetto, ma le\nfunzioni studiate sono differenti. Il confronto permette di spiegare perché\nl'osservazione finale debba essere collegata all'obiettivo iniziale. Se un\nrecipiente viene pulito, non si è per questo dimostrato che un suo eventuale\ndanno sia stato riparato. Se una parte appare nuovamente integra, non si può\ndedurre che ogni deposito sia stato eliminato. La relazione conclusiva nominerà\nseparatamente il problema iniziale, la formula scelta e il risultato osservato.\nQuesta disciplina del linguaggio rende lo studio dell'utilità quotidiana\naltrettanto rigoroso di quello degli effetti più vistosi.",
-      "folio": "58"
+      "folio": "61"
     },
     {
       "title": "Anno V · Semestre 4 · Apprendimento",
@@ -8823,7 +9295,7 @@
         ]
       ],
       "text": "Anno V · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Reparo, Scorgify. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Reparo\nConserva una descrizione del danno osservabile prima della dimostrazione.\nConfronta l’aspetto finale con il riferimento iniziale e indica quali verifiche il\ndocente abbia disposto sulla funzione dell’oggetto. Non confondere un\nmiglioramento visibile con ogni riparazione possibile.\nLa prova di Scorgify\nDistingui il deposito da trattare dalle caratteristiche proprie della superficie\nscelta. Descrivi il risultato della pulizia e spiegane la differenza rispetto a una\nriparazione. La relazione deve conservare il problema iniziale, non soltanto\nl’impressione finale.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione",
-      "folio": "59"
+      "folio": "62"
     },
     {
       "title": "Anno V · Semestre 4 · Apprendimento",
@@ -8859,7 +9331,7 @@
         ]
       ],
       "text": "imprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "60"
+      "folio": "63"
     },
     {
       "title": "Anno VI",
@@ -8870,7 +9342,7 @@
         "Incendio"
       ],
       "text": "Anno VI\nDescendo frenges\nIncendio",
-      "folio": "61"
+      "folio": "64"
     },
     {
       "title": "Descendo frenges",
@@ -9060,7 +9532,7 @@
         ]
       ],
       "text": "Anno VI · Semestre 1 · Teoria\nLa responsabilità degli effetti avanzati\nIl sesto anno comprende Descendo frenges e Incendio. Il primo viene studiato\ncome potenziamento di Descendo; il secondo per l'effetto di incendiare le\npersone. L'allievo deve saper affrontare descrizioni rilevanti senza sostituire la\nteoria con una ricerca di spettacolarità. Comprendere un effetto significa\nriconoscerne la natura, indicare ciò che è definito e non attribuirgli proprietà\nulteriori. Nella prima settimana il confronto riguarda la continuità con lo\nschianto al terreno; nella seconda il bersaglio umano e il significato della scelta\ndell'azione.\nDescendo frenges\nL’effetto studiato\nÈ un potenziamento di Descendo.\nLa continuità di un potenziamento\nDescendo frenges è un potenziamento di Descendo. La descrizione stabilisce\nun rapporto con l'incantesimo già studiato e richiede di riprenderne il nucleo: il\nbersaglio viene schiantato a terra. Non fornisce però una misura esatta del\npotenziamento né ne definisce tutte le conseguenze. La teoria avanzata deve\nconservare questa distinzione. Ripetere una conoscenza fondamentale non è\nuna regressione: permette di individuare ciò che si sa già e di evitare che il\nnome di una variante venga scambiato per una spiegazione sufficiente del suo\nfunzionamento.\nIntensità e responsabilità dell'osservazione\nQuando si studia un potenziamento, l'impressione prodotta sugli spettatori può\ndiventare più ingombrante della descrizione. Il docente deve ricondurre la\ndiscussione a domande precise: quale direzione è stata osservata, quale esito",
-      "folio": "62"
+      "folio": "65"
     },
     {
       "title": "Descendo frenges",
@@ -9173,7 +9645,7 @@
         ]
       ],
       "text": "era previsto, quali condizioni distinguevano la prova? Un rumore o un\nmovimento più appariscente non bastano da soli a stabilire ogni proprietà della\nvariante. L'allievo impara a dichiarare il riferimento rispetto al quale formula il\nconfronto. La preparazione dell'area deve considerare la natura dell'impatto,\nsenza ricercare danni aggiuntivi come dimostrazione di competenza.\nPrima dell'esecuzione avanzata\nIl capitolo prepara lo studente a spiegare una continuità teorica e a riconoscere\nun limite della propria conoscenza. Se gli viene chiesto quanto sia più forte la\nvariante, una risposta rigorosa non inventa un numero: richiama la descrizione\ndi potenziamento e le condizioni che il docente dovrà precisare nella\ndimostrazione. La pratica non deve trasformare un'informazione incompleta in\nuna promessa di padronanza. L'allievo presenterà prima un'analisi di Descendo,\npoi indicherà quali aspetti della variante richiedono osservazione e istruzione\nspecifica. Saper formulare queste domande costituisce una parte reale\ndell'apprendimento.",
-      "folio": "63"
+      "folio": "66"
     },
     {
       "title": "Anno VI · Semestre 2 · Apprendimento",
@@ -9363,7 +9835,7 @@
         ]
       ],
       "text": "Anno VI · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Descendo frenges. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Descendo frenges\nPresenta prima la spiegazione di Descendo. Annota poi le precisazioni del\ndocente sulla variante e separa il rapporto di potenziamento dalle differenze\neffettivamente osservate. Se un aspetto non è definito, formula la domanda\nsenza inventarne la risposta.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "64"
+      "folio": "67"
     },
     {
       "title": "Incendio",
@@ -9553,7 +10025,7 @@
         ]
       ],
       "text": "Anno VI · Semestre 3 · Teoria\nLa preparazione prima della dimostrazione\nA questo livello il docente richiede che gli allievi espongano una prova prima\ndi assistervi. Non devono inventare l'esecuzione, ma mostrare quali\ninformazioni rendano comprensibile ciò che verrà insegnato. Il risultato\nannunciato, il bersaglio, l'area e le condizioni del confronto formano il quadro\ndell'esercizio. Gli aspetti non definiti non vengono sostituiti da ipotesi. La\npratica riprende la spiegazione ricevuta e la relazione finale distingue\nosservazione e giudizio, dimostrando una maturità che comprende anche la\ncapacità di non promettere più di quanto si conosca.\nIncendio\nL’effetto studiato\nIncendia le persone.\nL'effetto sul bersaglio umano\nIncendio incendia le persone. La definizione identifica un effetto diretto sul\nsoggetto e non deve essere addolcita fino a renderla irriconoscibile né ampliata\nin un dominio generale su ogni fiamma. Il primo compito teorico consiste nel\ncomprendere la natura della conseguenza descritta. Studiare un incantesimo\nnon significa scegliere di impiegarlo in ogni circostanza. Al sesto anno l'allievo\ndeve saper distinguere conoscenza della formula, riconoscimento dell'effetto e\ngiudizio sull'azione, senza considerare l'apprendimento un'autorizzazione\npermanente all'uso sui compagni.\nDescrivere senza imitare\nUna spiegazione può essere completa anche prima di una dimostrazione diretta.\nSi possono analizzare il bersaglio previsto, il tipo di effetto e le conseguenze\nche rendono necessaria la direzione del docente. Lo studente non deve provare",
-      "folio": "65"
+      "folio": "68"
     },
     {
       "title": "Incendio",
@@ -9666,7 +10138,7 @@
         ]
       ],
       "text": "su un compagno ciò che non sa ancora descrivere. Nella lezione teorica si\ndiscute anche la differenza fra osservare una fiamma e stabilire quale formula\nl'abbia prodotta: effetti visivamente simili non provano un'identità di\nincantesimi. Il resoconto deve collegare ciò che viene visto alle condizioni note\ndella dimostrazione, indicando le incertezze.\nIl giudizio come conoscenza\nIl docente può presentare una situazione in cui il bersaglio sia riconoscibile, ma\nl'area circostante non sia stata esaminata. L'allievo preparato deve spiegare\nperché l'identificazione della persona non risolva da sola la scelta dell'azione.\nLa presenza di altri soggetti, la chiarezza dell'ordine e la possibilità di seguire\nl'intero esercizio restano elementi da valutare. La pratica verrà predisposta dal\ndocente nelle condizioni che riterrà adatte; il testo non ne stabilisce effetti\nnumerici, durata o procedure di neutralizzazione non descritte. La relazione\nfinale dovrà mostrare tanto la comprensione dell'effetto quanto la\nconsapevolezza della responsabilità che esso comporta.",
-      "folio": "66"
+      "folio": "69"
     },
     {
       "title": "Anno VI · Semestre 4 · Apprendimento",
@@ -9856,7 +10328,7 @@
         ]
       ],
       "text": "Anno VI · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Incendio. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Incendio\nEsponi l’effetto sul bersaglio umano e spiega quali condizioni il docente abbia\ndefinito per la prova guidata. Nella relazione distingui la conoscenza della\nformula dal giudizio sull’azione e non attribuire durata o conclusione\nautomatiche.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "67"
+      "folio": "70"
     },
     {
       "title": "Anno VII",
@@ -9866,7 +10338,7 @@
         "Saxa surgite"
       ],
       "text": "Anno VII\nSaxa surgite",
-      "folio": "68"
+      "folio": "71"
     },
     {
       "title": "Saxa surgite",
@@ -10056,7 +10528,7 @@
         ]
       ],
       "text": "Anno VII · Semestre 1 · Teoria\nLa complessità e il limite delle inferenze\nIl settimo anno introduce Saxa surgite nella sua assegnazione scolastica. Il\ngolem di pietra costituisce un risultato complesso, la cui descrizione non\ndefinisce ogni facoltà o comportamento. La prima settimana dedica teoria e\npratica alla comprensione della manifestazione secondo le indicazioni del\ndocente. La seconda riprende l'intero percorso attraverso confronti argomentati\ndelle formule già apprese. Il consolidamento non attribuisce al golem qualità\nnuove e non anticipa perfezionamenti successivi.\nSaxa surgite\nL’effetto studiato\nProduce un golem di pietra.\nLo studio del golem di pietra\nSaxa surgite è associato alla produzione di un golem di pietra. La descrizione\nindividua il risultato, ma non definisce ogni facoltà del golem, la sua\nautonomia o i modi in cui potrebbe essere diretto. Il settimo anno affronta\nproprio la differenza fra riconoscere un risultato complesso e attribuirgli una\ncondotta immaginata. Il termine 'golem' non costituisce una spiegazione\nsufficiente. Nella teoria lo studente deve separare ciò che appartiene all'effetto\ndichiarato da ciò che dovrebbe essere stabilito con un'istruzione specifica del\ndocente.\nUna presenza nello spazio\nLa presenza di una forma di pietra richiede di considerare l'ambiente in cui\nviene osservata. Lo studio dell'ingombro, delle posizioni e dell'accessibilità\ndella zona non attribuisce al golem nuove capacità: serve a comprendere che un\nrisultato occupa uno spazio condiviso. Un allievo può descrivere dove si trovi",
-      "folio": "69"
+      "folio": "72"
     },
     {
       "title": "Saxa surgite",
@@ -10162,7 +10634,7 @@
         ]
       ],
       "text": "la figura e quale aspetto sia riconoscibile senza sostenere di conoscerne ogni\npossibilità d'azione. Il docente farà distinguere l'osservazione della comparsa\nda eventuali comportamenti successivi, che non possono essere dati per certi\ndal solo nome della formula.\nLa maturità di una descrizione incompleta\nLa trattazione scolastica resta limitata all'assegnazione del settimo anno. Non\nanticipa capacità appartenenti a perfezionamenti successivi e non colma le\ninformazioni mancanti con racconti tradizionali. Un buon elaborato illustrerà il\nrisultato previsto, le condizioni che renderebbero leggibile una dimostrazione e\nle domande ancora aperte. Se uno studente afferma che il golem obbedisce a\nqualunque ordine, deve poter indicare su quale insegnamento si fondi: tale\nproprietà non discende automaticamente dalla descrizione qui studiata. La\npratica segue le precisazioni del docente; il compito del libro è fornire un\nmetodo rigoroso per comprenderle e discuterle.",
-      "folio": "70"
+      "folio": "73"
     },
     {
       "title": "Anno VII · Semestre 2 · Apprendimento",
@@ -10352,7 +10824,7 @@
         ]
       ],
       "text": "Anno VII · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Saxa surgite. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Saxa surgite\nRiconosci il golem di pietra nella dimostrazione predisposta e descrivine la\npresenza nello spazio. Se vengono mostrati comportamenti successivi, riportali\ncome osservazioni specifiche; non dedurre dal nome autonomia o obbedienza a\nqualunque ordine.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "71"
+      "folio": "74"
     },
     {
       "title": "Anno VII · Semestre 3 · Teoria",
@@ -10500,7 +10972,7 @@
         ]
       ],
       "text": "Anno VII · Semestre 3 · Teoria\nIl lettore che sa porre domande\nAl termine del percorso lo studente deve saper formulare domande migliori di\nquelle con cui ha iniziato. Non basta chiedere se un incantesimo sia potente;\noccorre chiedere quale effetto sia descritto, su quale bersaglio, con quale\nriferimento e con quali condizioni. Il docente valuterà una spiegazione estesa e\nuna dimostrazione guidata che restino coerenti fra loro. La relazione conclusiva\ndovrà poter essere letta da un altro allievo senza richiedere supposizioni. Il\ntraguardo del trattato è questa autonomia del giudizio, costruita attraverso la\nconoscenza precisa delle formule.\nLavorare sui riferimenti\nIl docente riprende le formule già apprese e propone confronti legati al tema\ndella lezione. Gli allievi espongono le definizioni pertinenti e motivano le\ndistinzioni che intendono usare. Quando una descrizione lascia aperto un\naspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la\ndimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più\naccurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni\nconfronto deve dichiarare il proprio criterio e conservare la specificità delle\nformule, evitando di considerare equivalenti risultati che si somigliano soltanto\nin parte.",
-      "folio": "72"
+      "folio": "75"
     },
     {
       "title": "Anno VII · Semestre 4 · Consolidamento",
@@ -10669,7 +11141,7 @@
         ]
       ],
       "text": "Anno VII · Semestre 4 · Consolidamento\nUn esercizio sulle conoscenze già apprese\nLa lezione non introduce una nuova formula. Il docente seleziona esercizi\ndistinti dal repertorio già studiato: Levioso, Lumos, Periculum, Wingardium\nleviosa, Accio, Colloshoo, Depulso, Alohomora, Arresto momentum,\nColloportus, Descendo, Ventus, Confundo, Favilla, Fragmen, Depulso fortis,\nDiffindo, Reparo, Scorgify, Descendo frenges, Incendio, Saxa surgite. Lo\nscopo è rendere più precisa la scelta del bersaglio, l’esposizione dell’obiettivo e\nla lettura del risultato. Gli allievi motivano prima la formula pertinente alla\nsituazione proposta. Se le informazioni non bastano per scegliere, indicano la\ndomanda necessaria invece di tentare un’esecuzione arbitraria. Il\nconsolidamento conserva gli anni di acquisizione delle formule e approfondisce\nil modo in cui esse vengono comprese.\nRivedere una dimostrazione\nIl docente può presentare una relazione incompleta e chiedere di individuare\nciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato\no il criterio con cui viene giudicato il risultato. Gli allievi propongono una\ncorrezione argomentata e la confrontano con una dimostrazione guidata. Le\nprove restano separate; non si attribuiscono nuovi effetti a combinazioni delle\nformule. Il lavoro mette in evidenza la differenza fra ricordare una definizione\ne saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio\nresoconto, conservando ciò che può sostenere e dichiarando ciò che richiede\nancora una precisazione.",
-      "folio": "73"
+      "folio": "76"
     },
     {
       "title": "Conclusione · La conoscenza che resta",
@@ -10803,7 +11275,7 @@
         ]
       ],
       "text": "Conclusione · La conoscenza che resta\nRitornare alle proprie spiegazioni\nUn trattato viene compreso quando il lettore sa usarne le distinzioni anche\nsenza ripeterne le parole. Al termine degli studi, l’allievo riprende una\nrelazione del primo anno e la confronta con una recente. Cerca ciò che ora sa\ndescrivere con maggiore precisione: il bersaglio, la condizione iniziale, il\nrapporto con il risultato, il limite dell’osservazione. Il progresso non consiste\nsoltanto nel numero delle formule conosciute. Si riconosce nella capacità di\ncomprendere un problema prima di agire e di raccontare un’esperienza senza\nattribuirle ciò che non è stato insegnato o verificato.\nUn insegnamento da trasmettere\nChi spiega a un altro studente assume la responsabilità delle proprie parole.\nUna definizione deve restare fedele all’effetto; un esempio deve dichiarare il\ncontesto; un confronto deve indicare il criterio. Le condizioni della pratica\nsaranno sempre distinte dalle proprietà generali della formula. Questa abitudine\nconsente di conservare un sapere condivisibile e correggibile. Il libro termina,\nma il metodo continua nel quaderno, nelle domande rivolte al docente e nella\ncura con cui ciascuno riferisce ciò che ha imparato.",
-      "folio": "74"
+      "folio": "77"
     }
   ],
   "chapters": [
@@ -10937,115 +11409,115 @@
     },
     {
       "title": "Favilla",
-      "page": 43
+      "page": 44
     },
     {
       "title": "Anno IV · Semestre 2 · Apprendimento",
-      "page": 45
+      "page": 47
     },
     {
       "title": "Anno IV · Semestre 3 · Teoria",
-      "page": 47
-    },
-    {
-      "title": "Fragmen",
-      "page": 47
-    },
-    {
-      "title": "Anno IV · Semestre 4 · Apprendimento",
       "page": 49
     },
     {
-      "title": "Anno V",
-      "page": 50
+      "title": "Fragmen",
+      "page": 49
     },
     {
-      "title": "Anno V · Semestre 1 · Teoria",
-      "page": 51
-    },
-    {
-      "title": "Depulso fortis",
-      "page": 51
-    },
-    {
-      "title": "Diffindo",
+      "title": "Anno IV · Semestre 4 · Apprendimento",
       "page": 52
     },
     {
-      "title": "Anno V · Semestre 2 · Apprendimento",
+      "title": "Anno V",
+      "page": 53
+    },
+    {
+      "title": "Anno V · Semestre 1 · Teoria",
       "page": 54
     },
     {
-      "title": "Anno V · Semestre 3 · Teoria",
-      "page": 56
+      "title": "Depulso fortis",
+      "page": 54
     },
     {
-      "title": "Reparo",
-      "page": 56
+      "title": "Diffindo",
+      "page": 55
     },
     {
-      "title": "Scorgify",
+      "title": "Anno V · Semestre 2 · Apprendimento",
       "page": 57
     },
     {
-      "title": "Anno V · Semestre 4 · Apprendimento",
+      "title": "Anno V · Semestre 3 · Teoria",
       "page": 59
     },
     {
+      "title": "Reparo",
+      "page": 59
+    },
+    {
+      "title": "Scorgify",
+      "page": 60
+    },
+    {
+      "title": "Anno V · Semestre 4 · Apprendimento",
+      "page": 62
+    },
+    {
       "title": "Anno VI",
-      "page": 61
-    },
-    {
-      "title": "Anno VI · Semestre 1 · Teoria",
-      "page": 62
-    },
-    {
-      "title": "Descendo frenges",
-      "page": 62
-    },
-    {
-      "title": "Anno VI · Semestre 2 · Apprendimento",
       "page": 64
     },
     {
-      "title": "Anno VI · Semestre 3 · Teoria",
+      "title": "Anno VI · Semestre 1 · Teoria",
       "page": 65
     },
     {
-      "title": "Incendio",
+      "title": "Descendo frenges",
       "page": 65
     },
     {
-      "title": "Anno VI · Semestre 4 · Apprendimento",
+      "title": "Anno VI · Semestre 2 · Apprendimento",
       "page": 67
     },
     {
-      "title": "Anno VII",
+      "title": "Anno VI · Semestre 3 · Teoria",
       "page": 68
     },
     {
-      "title": "Anno VII · Semestre 1 · Teoria",
-      "page": 69
+      "title": "Incendio",
+      "page": 68
     },
     {
-      "title": "Saxa surgite",
-      "page": 69
+      "title": "Anno VI · Semestre 4 · Apprendimento",
+      "page": 70
     },
     {
-      "title": "Anno VII · Semestre 2 · Apprendimento",
+      "title": "Anno VII",
       "page": 71
     },
     {
-      "title": "Anno VII · Semestre 3 · Teoria",
+      "title": "Anno VII · Semestre 1 · Teoria",
       "page": 72
     },
     {
+      "title": "Saxa surgite",
+      "page": 72
+    },
+    {
+      "title": "Anno VII · Semestre 2 · Apprendimento",
+      "page": 74
+    },
+    {
+      "title": "Anno VII · Semestre 3 · Teoria",
+      "page": 75
+    },
+    {
       "title": "Anno VII · Semestre 4 · Consolidamento",
-      "page": 73
+      "page": 76
     },
     {
       "title": "Conclusione · La conoscenza che resta",
-      "page": 74
+      "page": 77
     }
   ],
   "sections": [
@@ -11071,15 +11543,15 @@
     ],
     [
       "V",
-      49
+      52
     ],
     [
       "VI",
-      60
+      63
     ],
     [
       "VII",
-      67
+      70
     ]
   ],
   "edition": "2026-12-07",

@@ -50,8 +50,8 @@
       "assignment": "Scene Rp"
     }
   ],
-  "pagine": 74,
-  "parole_manuscritto": 12354,
+  "pagine": 77,
+  "parole_manuscritto": 13007,
   "regole": [
     "Solo assegnazioni scolastiche da 1 a 7; 7/post limitato al settimo anno",
     "Prima lezione settimanale teorica; seconda pratica",
@@ -59,5 +59,5 @@
     "Classificazione e nomi del registro conservati; prosa delle note corretta senza ampliarne l’effetto",
     "Anni senza nuove formule dedicati al consolidamento"
   ],
-  "sha256_html": "85c109f11af9e088fdd8308767c889678fe454c7eafd2aadc80a2eba18c6c435"
+  "sha256_html": "be03ccfa6be3529eb8faab93ca846b4adb19474442a360ce2b33d694430776e8"
 }

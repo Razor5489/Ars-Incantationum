@@ -537,6 +537,11 @@ Confonde le persone.
 Confundo confonde le persone. La descrizione riguarda una condizione del soggetto che non può essere letta con la stessa immediatezza di un cambiamento di colore. Un'esitazione, una risposta inattesa o un errore non dimostrano isolatamente l'azione della formula. La teoria del quarto anno approfondisce quindi il rapporto fra effetto dichiarato e indizi osservabili. Non si attribuiscono a Confundo capacità di cancellare ricordi, imporre comandi o modificare ogni convinzione del bersaglio. Confondere resta il centro della spiegazione e deve conservare il proprio significato specifico.
 
 
+### Attenzione, comprensione e risposta
+
+Per argomentare la confusione è utile distinguere tre momenti di una situazione ordinaria: prestare attenzione a ciò che viene detto, comprenderne il significato e scegliere una risposta. Una difficoltà in uno di questi momenti può rendere meno chiaro il comportamento complessivo. Questa distinzione fornisce un linguaggio con cui discutere Confundo: invece di limitarsi a dire che il soggetto è confuso, si può descrivere quale passaggio del compito concordato sia diventato incerto. Il docente può chiedere alla classe di separare una domanda non compresa da una risposta eseguita in modo diverso dal previsto. La qualità della spiegazione dipende dalla capacità di riconoscere queste differenze.
+
+
 ### Comportamento e interpretazione
 
 Per organizzare una dimostrazione il docente deve rendere noto il compito del soggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per molte ragioni; un confronto privo di riferimento iniziale rende difficile attribuire una differenza all'esercizio. Gli allievi distingueranno quindi la descrizione di un comportamento dal giudizio sulla condizione del compagno. Le parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione più delimitata di una pretesa spiegazione completa di ciò che pensa. Il confronto successivo non deve diventare un'occasione per deridere il soggetto.
@@ -545,6 +550,11 @@ Per organizzare una dimostrazione il docente deve rendere noto il compito del so
 ### La relazione di un effetto poco visibile
 
 Il quaderno registrerà le condizioni concordate, gli eventi osservati e le indicazioni fornite dal docente. La relazione manterrà distinta l'esperienza riferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver seguito una singola prova non permette di stabilire una durata universale o una gravità identica in ogni caso. L'apprendimento della formula sarà accompagnato da questa disciplina del ragionamento. Chi comprende Confundo deve saper spiegare anche perché il comportamento umano non possa essere ridotto a un segno unico e infallibile dell'incantesimo.
+
+
+### Un caso da discutere in aula
+
+Si immagini una persona incaricata di ascoltare un’indicazione e poi riferirla a un compagno. Nella discussione teorica la classe ricostruisce che cosa dovesse comprendere, quale risposta fosse attesa e quali elementi renderebbero incerto il confronto. Un’indicazione formulata male pone già un problema prima di qualunque incantesimo; una situazione iniziale chiara permette invece di discutere meglio ciò che cambia nella dimostrazione. Il professore può domandare: quali informazioni servono per parlare di confusione e quali possediamo davvero? La risposta deve collegare l’effetto studiato alle condizioni note. Questo esempio prepara un’argomentazione ordinata e insegna a spiegare una condizione del soggetto attraverso osservazioni motivate.
 
 
 ## Favilla
@@ -560,6 +570,11 @@ Genera una fiamma dalla bacchetta.
 Favilla genera una fiamma dalla bacchetta. La descrizione identifica il fenomeno e la sua origine, senza definirlo come una palla di fuoco o come l'incendio di una persona. Il confronto con le formule precedenti deve rispettare queste differenze. L'allievo può riconoscere un elemento comune, la fiamma, conservando però il modo specifico in cui ciascun effetto è descritto. La teoria del quarto anno insegna a non cancellare la precisione delle singole formule dentro una categoria troppo generica.
 
 
+### Origine, manifestazione e conseguenza
+
+La spiegazione di Favilla può essere organizzata intorno a tre riferimenti: il punto da cui la fiamma viene generata, la manifestazione riconoscibile e ciò che viene osservato successivamente nell’ambiente. L’origine dalla bacchetta appartiene alla definizione della formula. La descrizione della fiamma riguarda invece ciò che gli allievi riescono a seguire durante la prova. Gli eventi successivi richiedono un racconto distinto, perché sapere dove un fenomeno comincia non equivale ad averne osservato ogni conseguenza. Questa struttura permette al docente di sviluppare il ragionamento in più passaggi e allo studente di conservare un ordine anche quando la manifestazione cattura subito l’attenzione.
+
+
 ### Seguire una manifestazione
 
 Nella dimostrazione il docente farà osservare il punto di origine e la presenza della fiamma, precisando lo svolgimento dell'esercizio. Il libro non attribuisce dimensioni, durata o capacità particolari non definite. L'allievo deve distinguere ciò che riguarda l'incantesimo da ciò che deriva dall'ambiente: la posizione dei materiali, la disponibilità dello spazio e l'attenzione dei compagni sono condizioni della prova. Una buona preparazione non è una lista rituale di gesti, ma una spiegazione del motivo per cui l'effetto possa essere osservato con chiarezza.
@@ -568,6 +583,11 @@ Nella dimostrazione il docente farà osservare il punto di origine e la presenza
 ### La specificità nell'uso delle parole
 
 Il docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco, persona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a Favilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo esercizio rende visibile il valore della classificazione. Nella pratica successiva il resoconto deve mantenere la medesima precisione: origine, manifestazione ed eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal fatto che la fiamma ricordi un'altra formula. La comprensione consiste nel saper usare una distinzione anche quando le immagini esteriori potrebbero indurre a confonderla.
+
+
+### La differenza fra categoria e formula
+
+Le formule che richiamano il fuoco possono essere riunite per un confronto, ma ciascuna mantiene la propria descrizione. Favilla viene riconosciuta dalla fiamma generata dalla bacchetta; il fatto di discutere un elemento comune non basta a spiegare allo stesso modo gli altri incantesimi. Un esercizio teorico consiste nel partire dalla definizione di Favilla e chiedere quali parole siano indispensabili per identificarla. La classe può poi confrontare una descrizione precisa con una generica, come “è apparso del fuoco”, e spiegare quali informazioni la seconda abbia perso. Il professore dispone così di un argomento per illustrare il valore delle categorie: aiutano a ordinare lo studio quando conservano le differenze fra le singole formule.
 
 
 ## Anno IV · Semestre 2 · Apprendimento
@@ -614,6 +634,11 @@ Produce un colpo esplosivo leggero.
 Fragmen produce un colpo esplosivo leggero. L'aggettivo 'leggero' appartiene alla descrizione relativa dell'effetto e non equivale a un'assenza di conseguenze. La teoria deve conservare sia la natura esplosiva sia la qualificazione, senza trasformare quest'ultima in una misura universale. Lo studente impara così a leggere una descrizione composta: non è sufficiente riconoscere soltanto il colpo o soltanto l'esplosione. La formula viene studiata nella sua interezza, con un bersaglio dimostrativo e condizioni definite dal docente.
 
 
+### Il carattere brusco dell’evento
+
+Il carattere esplosivo del colpo richiede attenzione all’ordine degli eventi. In una manifestazione brusca lo spettatore può ricordare soprattutto l’impressione finale e perdere la distinzione fra ciò che precede il colpo, il momento dell’effetto e quanto accade dopo. La teoria insegna a ricostruire questi passaggi senza affidare l’intera spiegazione al rumore o alla sorpresa. Il docente può chiedere alla classe di raccontare la stessa dimostrazione in ordine cronologico e poi di individuare il punto in cui viene riconosciuto il colpo. Questo lavoro rende più chiaro che cosa venga effettivamente attribuito a Fragmen e quale parte del racconto riguardi le condizioni dell’ambiente.
+
+
 ### La scena dell'esplosione
 
 Un fenomeno esplosivo non si comprende considerando soltanto il punto che attira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che circonda la dimostrazione è parte della preparazione. Questo non autorizza a inventare un'estensione fissa dell'effetto: richiede semplicemente di rendere esplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che hanno riconosciuto senza completare l'evento con particolari non visti. Il rumore, da solo, non costituisce una descrizione completa del colpo esplosivo e non misura ogni conseguenza.
@@ -622,6 +647,11 @@ Un fenomeno esplosivo non si comprende considerando soltanto il punto che attira
 ### La leggerezza come termine da spiegare
 
 Se il docente chiede perché il colpo venga definito leggero, l'allievo deve riferirsi alla descrizione del corso e alle condizioni del confronto eventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o che tutti i bersagli reagiscano allo stesso modo. La relazione della pratica indicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le osservazioni dalle valutazioni comparative. Questo rigore prepara lo studio successivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere spiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'.
+
+
+### Un confronto che renda utile la definizione
+
+Per spiegare la qualificazione di colpo leggero è importante dichiarare il riferimento del confronto, quando il docente ne propone uno. Il numero di oggetti mossi o l’impressione degli spettatori possono cambiare anche perché cambia la situazione: una disposizione diversa del materiale rende diverso ciò che si nota. La classe deve quindi chiedersi quali condizioni siano comparabili prima di formulare un giudizio sull’effetto. Il professore può presentare due resoconti e domandare quale consenta una conclusione meglio motivata. L’argomentazione dovrà conservare insieme la natura esplosiva del colpo e la sua qualificazione, collegandole al caso studiato senza trasformare una singola osservazione in una misura universale.
 
 
 ## Anno IV · Semestre 4 · Apprendimento
