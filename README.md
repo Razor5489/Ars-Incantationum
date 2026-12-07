@@ -11,3 +11,9 @@ Il sito è contenuto interamente in `index.html`; immagini delle pagine, stili e
 - `revisione.json`: criteri di selezione e riscontro della revisione.
 
 Le versioni precedenti rimangono nella cronologia Git. I dati e le pagine del vecchio programma sono stati sostituiti per evitare letture o ricostruzioni incoerenti.
+
+## Edizione illustrata
+
+Sette tavole a colori aprono le annualità; tre vignette accompagnano Confundo, Favilla e Fragmen. Il manoscritto teorico è identico alla versione precedente. Le immagini sono illustrazioni originali contemporanee in stile incisione colorata e acquerello ottocentesco, non fotografie storiche.
+
+Le tavole sono incorporate nel lettore per permettere la lettura senza dipendenze esterne. I file JPEG ottimizzati e i prompt di creazione sono conservati in `illustrations/`. Il modello in `book-source.json` contiene anche i dati delle immagini.
