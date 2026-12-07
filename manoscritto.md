@@ -54,7 +54,7 @@ Un confronto utile comincia dalle descrizioni. Due incantesimi possono avere una
 Una relazione è completa quando permette a un lettore assente di ricostruire il ragionamento essenziale. Non deve riprodurre ogni gesto, ma conservare l'obiettivo, la situazione iniziale, l'azione osservata e le conclusioni motivate. Un'incertezza dichiarata rende il testo più affidabile di una certezza inventata. La revisione del quaderno consiste nel cercare le frasi che affermano più di quanto sia stato osservato e nel correggerle. Così la scrittura diventa parte dello studio: non una trascrizione passiva, ma uno strumento per scoprire che cosa si è compreso e che cosa richieda ancora una spiegazione.
 
 
-## Anno I · Lezione 1 · Teoria
+## Anno I · Semestre 1 · Teoria
 
 
 ### Luce, segnalazione e movimento
@@ -108,7 +108,7 @@ La valutazione di una luce dipende anche dalle condizioni in cui viene osservata
 Una dimostrazione ben condotta comincia scegliendo un particolare ordinario da osservare, per esempio il bordo di una pagina. Lo scopo non è scoprire scritture nascoste, ma verificare come l'illuminazione aiuti la lettura. Se un allievo dichiara di aver rivelato qualcosa di segreto soltanto perché ora lo vede meglio, ha confuso un miglioramento della visibilità con una proprietà speciale. La prima lezione teorica insegna proprio a non oltrepassare ciò che l'esperienza consente di affermare. Nella pratica successiva il docente potrà chiedere una descrizione prima e dopo l'esecuzione, così da confrontare l'osservazione iniziale con quella finale.
 
 
-## Anno I · Lezione 2 · Apprendimento
+## Anno I · Semestre 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -131,7 +131,7 @@ Descrivi un particolare leggibile di una pagina prima e dopo l’illuminazione p
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno I · Lezione 3 · Teoria
+## Anno I · Semestre 3 · Teoria
 
 
 ### Due modi di preparare l'attenzione
@@ -185,7 +185,7 @@ Muovere un oggetto richiede un obiettivo più preciso del semplice desiderio di 
 Il rapporto con Levioso offre un utile esercizio di ragionamento. Entrambe le formule possono far pensare al distacco da terra, ma le loro descrizioni distinguono persone e oggetti, sospensione e movimento guidato. Non si tratta di cercare una formula migliore in assoluto: occorre scegliere quella pertinente alla domanda. In aula si potrà seguire un singolo oggetto, descrivendone la posizione a momenti successivi. La relazione finale deve consentire a un compagno assente di ricostruire il percorso senza aver visto la prova. Un racconto preciso vale più di un elenco di aggettivi sull'abilità dell'esecutore.
 
 
-## Anno I · Lezione 4 · Apprendimento
+## Anno I · Semestre 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -208,7 +208,7 @@ Indica l’oggetto e descrivi un percorso concordato con il docente. Nel resocon
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno II · Lezione 1 · Teoria
+## Anno II · Semestre 1 · Teoria
 
 
 ### Le direzioni e l'appoggio
@@ -262,7 +262,7 @@ Le scarpe hanno una funzione nella posizione del corpo: collegano il passo alla 
 Una buona relazione non si limita alla frase 'il compagno non si muove'. Deve spiegare quale elemento dell'esercizio consente di collegare la difficoltà all'adesione delle scarpe. Anche la decisione di restare fermo produce immobilità apparente, ma non dimostra un effetto magico. Questa distinzione permette al docente di introdurre il valore del confronto: si descrive prima una condizione ordinaria, poi quella osservata durante la prova. La descrizione disponibile non stabilisce durata, resistenza o modo di rimozione dell'adesione. Tali aspetti non devono essere colmati con supposizioni né trasformati in promesse agli altri studenti.
 
 
-## Anno II · Lezione 2 · Apprendimento
+## Anno II · Semestre 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -285,7 +285,7 @@ Distingui l’adesione delle scarpe dalle reazioni del soggetto informato della 
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno II · Lezione 3 · Teoria
+## Anno II · Semestre 3 · Teoria
 
 
 ### Conservare il bersaglio nel ragionamento
@@ -316,7 +316,7 @@ Quando un oggetto viene respinto, l'attenzione dell'esecutore deve estendersi al
 Accio e Depulso possono essere studiati sullo stesso oggetto in momenti distinti, sotto la direzione del docente. Il confronto non serve a stabilire che ogni richiamo e ogni repulsione abbiano pari intensità, ma a rendere riconoscibili le direzioni delle due azioni. Gli appunti registrino posizione iniziale, movimento osservato e punto in cui termina la prova. Espressioni come 'più forte' devono riferirsi a un confronto dichiarato, non alla sola impressione dell'esecutore. Nel secondo anno l'obiettivo è imparare a collegare il nome della formula a un effetto preciso, mantenendo separati risultato, condizioni e valutazione personale.
 
 
-## Anno II · Lezione 4 · Apprendimento
+## Anno II · Semestre 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -334,7 +334,7 @@ Descrivi ciò che si trova oltre l’oggetto dimostrativo prima della repulsione
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno III · Lezione 1 · Teoria
+## Anno III · Semestre 1 · Teoria
 
 
 ### Accessi e variazioni del movimento
@@ -411,7 +411,7 @@ Una porta separa persone e ambienti. Prima di chiuderla, anche in una dimostrazi
 La relazione della prova deve distinguere tre elementi: la porta prima dell'esecuzione, l'azione osservata e la condizione finale. Se il passaggio era già chiuso, il risultato non è confrontabile nello stesso modo di una chiusura effettivamente osservata. Se la porta viene spinta da qualcuno, occorre dichiararlo. Un confronto ordinato con una successiva apertura potrà essere disposto dal docente, ma non deve diventare una gara a forzare l'accesso. Il valore della lezione sta nell'imparare a descrivere un cambiamento e a limitarne le conclusioni, rispettando la funzione e la disponibilità degli ambienti scolastici.
 
 
-## Anno III · Lezione 2 · Apprendimento
+## Anno III · Semestre 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -439,7 +439,7 @@ Segui la porta dalla condizione iniziale alla chiusura. Distingui la chiusura os
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno III · Lezione 3 · Teoria
+## Anno III · Semestre 3 · Teoria
 
 
 ### L'informazione e il suo contesto
@@ -493,7 +493,7 @@ Prima della prova occorre osservare lo spazio interessato. Fogli sciolti, materi
 Durante una dimostrazione il docente può assegnare ai compagni punti di osservazione distinti e chiedere resoconti separati. Le differenze non rappresentano necessariamente errori: possono dipendere dalla posizione o dall'attenzione rivolta a elementi diversi. Si confronteranno poi le descrizioni, cercando quelle sostenute da elementi riconoscibili. Non si concluderà che l'incantatore possa dirigere ogni movimento dell'aria perché una singola raffica è stata osservata. La relazione finale deve spiegare quale fenomeno è stato cercato, quali indizi lo hanno reso riconoscibile e quali conseguenze ambientali richiedevano di essere considerate nella preparazione.
 
 
-## Anno III · Lezione 4 · Apprendimento
+## Anno III · Semestre 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -516,7 +516,7 @@ Prima della prova descrivi le condizioni dell’ambiente. Confronta gli indizi d
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno IV · Lezione 1 · Teoria
+## Anno IV · Semestre 1 · Teoria
 
 
 ### Confusione e manifestazione della fiamma
@@ -570,7 +570,7 @@ Nella dimostrazione il docente farà osservare il punto di origine e la presenza
 Il docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco, persona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a Favilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo esercizio rende visibile il valore della classificazione. Nella pratica successiva il resoconto deve mantenere la medesima precisione: origine, manifestazione ed eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal fatto che la fiamma ricordi un'altra formula. La comprensione consiste nel saper usare una distinzione anche quando le immagini esteriori potrebbero indurre a confonderla.
 
 
-## Anno IV · Lezione 2 · Apprendimento
+## Anno IV · Semestre 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -593,7 +593,7 @@ Segui l’origine della fiamma dalla bacchetta. Spiega in che cosa questa descri
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno IV · Lezione 3 · Teoria
+## Anno IV · Semestre 3 · Teoria
 
 
 ### Il colpo esplosivo leggero
@@ -624,7 +624,7 @@ Un fenomeno esplosivo non si comprende considerando soltanto il punto che attira
 Se il docente chiede perché il colpo venga definito leggero, l'allievo deve riferirsi alla descrizione del corso e alle condizioni del confronto eventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o che tutti i bersagli reagiscano allo stesso modo. La relazione della pratica indicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le osservazioni dalle valutazioni comparative. Questo rigore prepara lo studio successivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere spiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'.
 
 
-## Anno IV · Lezione 4 · Apprendimento
+## Anno IV · Semestre 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -642,7 +642,7 @@ Riconosci il colpo esplosivo leggero nella prova predisposta. Spiega perché la 
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno V · Lezione 1 · Teoria
+## Anno V · Semestre 1 · Teoria
 
 
 ### Potenziare, tagliare, riparare, pulire
@@ -696,7 +696,7 @@ Per rendere leggibile una prova di taglio il docente predispone un materiale dim
 La qualità dell'esercizio non si misura soltanto dalla rapidità. Un taglio ottenuto in una parte diversa da quella indicata dimostra una differenza fra intenzione e risultato che deve essere discussa, anche se l'effetto è evidente. La relazione descriva dove si trovava il materiale, quale parte era stata scelta e che cosa è stato osservato dopo la prova. Non si useranno persone come mezzi per rendere più convincente la dimostrazione. Il principio didattico è imparare a formulare un obiettivo delimitato e a valutarne l'esito con lo stesso rigore con cui si riconosce la natura dell'effetto.
 
 
-## Anno V · Lezione 2 · Apprendimento
+## Anno V · Semestre 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -719,7 +719,7 @@ Descrivi il materiale dimostrativo e la parte indicata prima dell’esecuzione. 
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno V · Lezione 3 · Teoria
+## Anno V · Semestre 3 · Teoria
 
 
 ### L'aspetto finale non racconta tutto
@@ -773,7 +773,7 @@ Il docente farà descrivere la superficie prima dell'esecuzione e chiederà qual
 Scorgify e Reparo possono entrambe cambiare l'aspetto di un oggetto, ma le funzioni studiate sono differenti. Il confronto permette di spiegare perché l'osservazione finale debba essere collegata all'obiettivo iniziale. Se un recipiente viene pulito, non si è per questo dimostrato che un suo eventuale danno sia stato riparato. Se una parte appare nuovamente integra, non si può dedurre che ogni deposito sia stato eliminato. La relazione conclusiva nominerà separatamente il problema iniziale, la formula scelta e il risultato osservato. Questa disciplina del linguaggio rende lo studio dell'utilità quotidiana altrettanto rigoroso di quello degli effetti più vistosi.
 
 
-## Anno V · Lezione 4 · Apprendimento
+## Anno V · Semestre 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -796,7 +796,7 @@ Distingui il deposito da trattare dalle caratteristiche proprie della superficie
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno VI · Lezione 1 · Teoria
+## Anno VI · Semestre 1 · Teoria
 
 
 ### La responsabilità degli effetti avanzati
@@ -827,7 +827,7 @@ Quando si studia un potenziamento, l'impressione prodotta sugli spettatori può 
 Il capitolo prepara lo studente a spiegare una continuità teorica e a riconoscere un limite della propria conoscenza. Se gli viene chiesto quanto sia più forte la variante, una risposta rigorosa non inventa un numero: richiama la descrizione di potenziamento e le condizioni che il docente dovrà precisare nella dimostrazione. La pratica non deve trasformare un'informazione incompleta in una promessa di padronanza. L'allievo presenterà prima un'analisi di Descendo, poi indicherà quali aspetti della variante richiedono osservazione e istruzione specifica. Saper formulare queste domande costituisce una parte reale dell'apprendimento.
 
 
-## Anno VI · Lezione 2 · Apprendimento
+## Anno VI · Semestre 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -845,7 +845,7 @@ Presenta prima la spiegazione di Descendo. Annota poi le precisazioni del docent
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno VI · Lezione 3 · Teoria
+## Anno VI · Semestre 3 · Teoria
 
 
 ### La preparazione prima della dimostrazione
@@ -876,7 +876,7 @@ Una spiegazione può essere completa anche prima di una dimostrazione diretta. S
 Il docente può presentare una situazione in cui il bersaglio sia riconoscibile, ma l'area circostante non sia stata esaminata. L'allievo preparato deve spiegare perché l'identificazione della persona non risolva da sola la scelta dell'azione. La presenza di altri soggetti, la chiarezza dell'ordine e la possibilità di seguire l'intero esercizio restano elementi da valutare. La pratica verrà predisposta dal docente nelle condizioni che riterrà adatte; il testo non ne stabilisce effetti numerici, durata o procedure di neutralizzazione non descritte. La relazione finale dovrà mostrare tanto la comprensione dell'effetto quanto la consapevolezza della responsabilità che esso comporta.
 
 
-## Anno VI · Lezione 4 · Apprendimento
+## Anno VI · Semestre 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -894,7 +894,7 @@ Esponi l’effetto sul bersaglio umano e spiega quali condizioni il docente abbi
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno VII · Lezione 1 · Teoria
+## Anno VII · Semestre 1 · Teoria
 
 
 ### La complessità e il limite delle inferenze
@@ -925,7 +925,7 @@ La presenza di una forma di pietra richiede di considerare l'ambiente in cui vie
 La trattazione scolastica resta limitata all'assegnazione del settimo anno. Non anticipa capacità appartenenti a perfezionamenti successivi e non colma le informazioni mancanti con racconti tradizionali. Un buon elaborato illustrerà il risultato previsto, le condizioni che renderebbero leggibile una dimostrazione e le domande ancora aperte. Se uno studente afferma che il golem obbedisce a qualunque ordine, deve poter indicare su quale insegnamento si fondi: tale proprietà non discende automaticamente dalla descrizione qui studiata. La pratica segue le precisazioni del docente; il compito del libro è fornire un metodo rigoroso per comprenderle e discuterle.
 
 
-## Anno VII · Lezione 2 · Apprendimento
+## Anno VII · Semestre 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
@@ -943,7 +943,7 @@ Riconosci il golem di pietra nella dimostrazione predisposta e descrivine la pre
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno VII · Lezione 3 · Teoria
+## Anno VII · Semestre 3 · Teoria
 
 
 ### Il lettore che sa porre domande
@@ -956,7 +956,7 @@ Al termine del percorso lo studente deve saper formulare domande migliori di que
 Il docente riprende le formule già apprese e propone confronti legati al tema della lezione. Gli allievi espongono le definizioni pertinenti e motivano le distinzioni che intendono usare. Quando una descrizione lascia aperto un aspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la dimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più accurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni confronto deve dichiarare il proprio criterio e conservare la specificità delle formule, evitando di considerare equivalenti risultati che si somigliano soltanto in parte.
 
 
-## Anno VII · Lezione 4 · Consolidamento
+## Anno VII · Semestre 4 · Consolidamento
 
 
 ### Un esercizio sulle conoscenze già apprese
