@@ -88,6 +88,27 @@
       "source_effect": "Crea una già di vento"
     },
     {
+      "name": "Confundo",
+      "year": 4,
+      "effect": "Confonde le persone",
+      "source_year": "4",
+      "source_effect": "confonde le persone"
+    },
+    {
+      "name": "Favilla",
+      "year": 4,
+      "effect": "Genera una fiamma dalla bacchetta",
+      "source_year": "4",
+      "source_effect": "genera una fiamma dalla bacchetta"
+    },
+    {
+      "name": "Fragmen",
+      "year": 4,
+      "effect": "Produce un colpo esplosivo leggero",
+      "source_year": "4",
+      "source_effect": "colpo esplosivo leggero"
+    },
+    {
       "name": "Depulso fortis",
       "year": 5,
       "effect": "Produce un’onda d’urto più forte di Depulso",
@@ -263,28 +284,38 @@
       "week": 1,
       "number": 1,
       "type": "teoria",
-      "spells": []
+      "spells": [
+        "Confundo",
+        "Favilla"
+      ]
     },
     {
       "year": 4,
       "week": 1,
       "number": 2,
-      "type": "consolidamento",
-      "spells": []
+      "type": "pratica",
+      "spells": [
+        "Confundo",
+        "Favilla"
+      ]
     },
     {
       "year": 4,
       "week": 2,
       "number": 3,
       "type": "teoria",
-      "spells": []
+      "spells": [
+        "Fragmen"
+      ]
     },
     {
       "year": 4,
       "week": 2,
       "number": 4,
-      "type": "consolidamento",
-      "spells": []
+      "type": "pratica",
+      "spells": [
+        "Fragmen"
+      ]
     },
     {
       "year": 5,

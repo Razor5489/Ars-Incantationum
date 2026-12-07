@@ -1,5 +1,5 @@
 {
-  "incantesimi_inclusi": 19,
+  "incantesimi_inclusi": 22,
   "incantesimi_esclusi": [
     {
       "name": "Suspensio",
@@ -50,8 +50,8 @@
       "assignment": "Scene Rp"
     }
   ],
-  "pagine": 70,
-  "parole_manuscritto": 11632,
+  "pagine": 74,
+  "parole_manuscritto": 12354,
   "regole": [
     "Solo assegnazioni scolastiche da 1 a 7; 7/post limitato al settimo anno",
     "Prima lezione settimanale teorica; seconda pratica",
@@ -59,5 +59,5 @@
     "Classificazione e nomi del registro conservati; prosa delle note corretta senza ampliarne l’effetto",
     "Anni senza nuove formule dedicati al consolidamento"
   ],
-  "sha256_html": "2753dcc7c0ec30b74a8724a0f5cf57f350c3e5122cafdd734d31171ce4b70f49"
+  "sha256_html": "0dd589f43a7de60a7421dec18e8570a8251dace41f57bb89c3641471d6b5ade0"
 }

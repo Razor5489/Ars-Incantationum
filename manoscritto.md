@@ -519,53 +519,127 @@ Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la 
 ## Anno IV · Lezione 1 · Teoria
 
 
-### Un anno di consolidamento
+### Confusione e manifestazione della fiamma
 
-Il quarto anno non introduce nuove formule. Questo spazio didattico viene dedicato a una conoscenza più esigente di quelle già apprese. Nella prima settimana si approfondisce il riconoscimento del bersaglio e la differenza fra sospensione, levitazione e richiamo. Nella seconda si analizzano accessi, rallentamento, repulsione, schianto e vento, secondo le descrizioni dei corsi precedenti. Non si spostano gli incantesimi di anno e non si inventano varianti per riempire il programma. Il progresso consiste nella qualità del ragionamento e nell'autonomia con cui lo studente prepara una prova.
-
-
-### Lavorare sui riferimenti
-
-Il docente riprende le formule già apprese e propone confronti legati al tema della lezione. Gli allievi espongono le definizioni pertinenti e motivano le distinzioni che intendono usare. Quando una descrizione lascia aperto un aspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la dimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più accurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni confronto deve dichiarare il proprio criterio e conservare la specificità delle formule, evitando di considerare equivalenti risultati che si somigliano soltanto in parte.
+Il quarto anno comprende Confundo, Favilla e Fragmen. Nella prima settimana si studiano la confusione delle persone e la generazione di una fiamma dalla bacchetta. Le due formule richiedono criteri di osservazione differenti: un comportamento del soggetto non si legge come una manifestazione luminosa. La teoria insegna quindi a distinguere l’effetto dichiarato, gli indizi osservati e le interpretazioni dell’allievo. La pratica della seconda lezione riprende separatamente ciascuna formula, nelle condizioni chiarite dal docente. Il confronto non aggiunge capacità agli incantesimi: rende più precisa la comprensione di ciò che ciascuno produce.
 
 
-## Anno IV · Lezione 2 · Consolidamento
+## Confundo
 
 
-### Un esercizio sulle conoscenze già apprese
+### L’effetto studiato
 
-La lezione non introduce una nuova formula. Il docente seleziona esercizi distinti dal repertorio già studiato: Levioso, Lumos, Periculum, Wingardium leviosa, Accio, Colloshoo, Depulso, Alohomora, Arresto momentum, Colloportus, Descendo, Ventus. Lo scopo è rendere più precisa la scelta del bersaglio, l’esposizione dell’obiettivo e la lettura del risultato. Gli allievi motivano prima la formula pertinente alla situazione proposta. Se le informazioni non bastano per scegliere, indicano la domanda necessaria invece di tentare un’esecuzione arbitraria. Il consolidamento conserva gli anni di acquisizione delle formule e approfondisce il modo in cui esse vengono comprese.
+Confonde le persone.
 
 
-### Rivedere una dimostrazione
+### La confusione della persona
 
-Il docente può presentare una relazione incompleta e chiedere di individuare ciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato o il criterio con cui viene giudicato il risultato. Gli allievi propongono una correzione argomentata e la confrontano con una dimostrazione guidata. Le prove restano separate; non si attribuiscono nuovi effetti a combinazioni delle formule. Il lavoro mette in evidenza la differenza fra ricordare una definizione e saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio resoconto, conservando ciò che può sostenere e dichiarando ciò che richiede ancora una precisazione.
+Confundo confonde le persone. La descrizione riguarda una condizione del soggetto che non può essere letta con la stessa immediatezza di un cambiamento di colore. Un'esitazione, una risposta inattesa o un errore non dimostrano isolatamente l'azione della formula. La teoria del quarto anno approfondisce quindi il rapporto fra effetto dichiarato e indizi osservabili. Non si attribuiscono a Confundo capacità di cancellare ricordi, imporre comandi o modificare ogni convinzione del bersaglio. Confondere resta il centro della spiegazione e deve conservare il proprio significato specifico.
+
+
+### Comportamento e interpretazione
+
+Per organizzare una dimostrazione il docente deve rendere noto il compito del soggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per molte ragioni; un confronto privo di riferimento iniziale rende difficile attribuire una differenza all'esercizio. Gli allievi distingueranno quindi la descrizione di un comportamento dal giudizio sulla condizione del compagno. Le parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione più delimitata di una pretesa spiegazione completa di ciò che pensa. Il confronto successivo non deve diventare un'occasione per deridere il soggetto.
+
+
+### La relazione di un effetto poco visibile
+
+Il quaderno registrerà le condizioni concordate, gli eventi osservati e le indicazioni fornite dal docente. La relazione manterrà distinta l'esperienza riferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver seguito una singola prova non permette di stabilire una durata universale o una gravità identica in ogni caso. L'apprendimento della formula sarà accompagnato da questa disciplina del ragionamento. Chi comprende Confundo deve saper spiegare anche perché il comportamento umano non possa essere ridotto a un segno unico e infallibile dell'incantesimo.
+
+
+## Favilla
+
+
+### L’effetto studiato
+
+Genera una fiamma dalla bacchetta.
+
+
+### La fiamma dalla bacchetta
+
+Favilla genera una fiamma dalla bacchetta. La descrizione identifica il fenomeno e la sua origine, senza definirlo come una palla di fuoco o come l'incendio di una persona. Il confronto con le formule precedenti deve rispettare queste differenze. L'allievo può riconoscere un elemento comune, la fiamma, conservando però il modo specifico in cui ciascun effetto è descritto. La teoria del quarto anno insegna a non cancellare la precisione delle singole formule dentro una categoria troppo generica.
+
+
+### Seguire una manifestazione
+
+Nella dimostrazione il docente farà osservare il punto di origine e la presenza della fiamma, precisando lo svolgimento dell'esercizio. Il libro non attribuisce dimensioni, durata o capacità particolari non definite. L'allievo deve distinguere ciò che riguarda l'incantesimo da ciò che deriva dall'ambiente: la posizione dei materiali, la disponibilità dello spazio e l'attenzione dei compagni sono condizioni della prova. Una buona preparazione non è una lista rituale di gesti, ma una spiegazione del motivo per cui l'effetto possa essere osservato con chiarezza.
+
+
+### La specificità nell'uso delle parole
+
+Il docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco, persona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a Favilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo esercizio rende visibile il valore della classificazione. Nella pratica successiva il resoconto deve mantenere la medesima precisione: origine, manifestazione ed eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal fatto che la fiamma ricordi un'altra formula. La comprensione consiste nel saper usare una distinzione anche quando le immagini esteriori potrebbero indurre a confonderla.
+
+
+## Anno IV · Lezione 2 · Apprendimento
+
+
+### Dalla spiegazione alla dimostrazione
+
+La seconda lezione della settimana riprende la teoria di Confundo, Favilla. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+
+
+### La prova di Confundo
+
+Segui il compito concordato per la persona coinvolta nella dimostrazione e descrivi i comportamenti osservati. Mantieni distinta l’esperienza riferita dal soggetto ed evita di trattare un singolo errore come prova completa della sua condizione.
+
+
+### La prova di Favilla
+
+Segui l’origine della fiamma dalla bacchetta. Spiega in che cosa questa descrizione differisca da una palla di fuoco e dall’incendio della persona, conservando la specificità della formula anche nel confronto.
+
+
+### Il confronto conclusivo
+
+Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
 ## Anno IV · Lezione 3 · Teoria
 
 
-### Il problema di una scelta motivata
+### Il colpo esplosivo leggero
 
-Il docente presenta situazioni descrittive e chiede quale formula studiata sia pertinente all'obiettivo dichiarato. L'allievo deve prima spiegare la scelta, poi indicare ciò che occorre conoscere per rendere leggibile l'esercizio. Se i dati non bastano, dovrà riconoscerlo e formulare una domanda. Questo lavoro approfondisce il giudizio senza estendere le capacità degli incantesimi. La pratica comprende dimostrazioni distinte, non combinazioni a cui vengano attribuiti nuovi effetti. La relazione finale mostra il passaggio dalla conoscenza del nome alla capacità di giustificare la scelta.
-
-
-### Lavorare sui riferimenti
-
-Il docente riprende le formule già apprese e propone confronti legati al tema della lezione. Gli allievi espongono le definizioni pertinenti e motivano le distinzioni che intendono usare. Quando una descrizione lascia aperto un aspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la dimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più accurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni confronto deve dichiarare il proprio criterio e conservare la specificità delle formule, evitando di considerare equivalenti risultati che si somigliano soltanto in parte.
+La seconda settimana è dedicata a Fragmen. Il risultato viene studiato come colpo esplosivo leggero, conservando entrambe le parti della descrizione. La qualificazione non equivale a un’assenza di conseguenze e non assegna una misura universale all’effetto. Il docente farà distinguere l’azione dal solo rumore e dalle impressioni degli osservatori, preparando una dimostrazione leggibile. Nella quarta lezione l’apprendimento pratico sarà confrontato con la spiegazione iniziale. Il quaderno dovrà conservare il bersaglio dell’esercizio, le condizioni predisposte e il risultato effettivamente seguito, senza trasformare una singola prova in una regola valida per ogni situazione.
 
 
-## Anno IV · Lezione 4 · Consolidamento
+## Fragmen
 
 
-### Un esercizio sulle conoscenze già apprese
+### L’effetto studiato
 
-La lezione non introduce una nuova formula. Il docente seleziona esercizi distinti dal repertorio già studiato: Levioso, Lumos, Periculum, Wingardium leviosa, Accio, Colloshoo, Depulso, Alohomora, Arresto momentum, Colloportus, Descendo, Ventus. Lo scopo è rendere più precisa la scelta del bersaglio, l’esposizione dell’obiettivo e la lettura del risultato. Gli allievi motivano prima la formula pertinente alla situazione proposta. Se le informazioni non bastano per scegliere, indicano la domanda necessaria invece di tentare un’esecuzione arbitraria. Il consolidamento conserva gli anni di acquisizione delle formule e approfondisce il modo in cui esse vengono comprese.
+Produce un colpo esplosivo leggero.
 
 
-### Rivedere una dimostrazione
+### Il colpo esplosivo leggero
 
-Il docente può presentare una relazione incompleta e chiedere di individuare ciò che manca: la condizione iniziale, il bersaglio, il tratto dell’azione osservato o il criterio con cui viene giudicato il risultato. Gli allievi propongono una correzione argomentata e la confrontano con una dimostrazione guidata. Le prove restano separate; non si attribuiscono nuovi effetti a combinazioni delle formule. Il lavoro mette in evidenza la differenza fra ricordare una definizione e saperla usare per comprendere un caso. Alla fine ciascuno riscrive il proprio resoconto, conservando ciò che può sostenere e dichiarando ciò che richiede ancora una precisazione.
+Fragmen produce un colpo esplosivo leggero. L'aggettivo 'leggero' appartiene alla descrizione relativa dell'effetto e non equivale a un'assenza di conseguenze. La teoria deve conservare sia la natura esplosiva sia la qualificazione, senza trasformare quest'ultima in una misura universale. Lo studente impara così a leggere una descrizione composta: non è sufficiente riconoscere soltanto il colpo o soltanto l'esplosione. La formula viene studiata nella sua interezza, con un bersaglio dimostrativo e condizioni definite dal docente.
+
+
+### La scena dell'esplosione
+
+Un fenomeno esplosivo non si comprende considerando soltanto il punto che attira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che circonda la dimostrazione è parte della preparazione. Questo non autorizza a inventare un'estensione fissa dell'effetto: richiede semplicemente di rendere esplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che hanno riconosciuto senza completare l'evento con particolari non visti. Il rumore, da solo, non costituisce una descrizione completa del colpo esplosivo e non misura ogni conseguenza.
+
+
+### La leggerezza come termine da spiegare
+
+Se il docente chiede perché il colpo venga definito leggero, l'allievo deve riferirsi alla descrizione del corso e alle condizioni del confronto eventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o che tutti i bersagli reagiscano allo stesso modo. La relazione della pratica indicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le osservazioni dalle valutazioni comparative. Questo rigore prepara lo studio successivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere spiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'.
+
+
+## Anno IV · Lezione 4 · Apprendimento
+
+
+### Dalla spiegazione alla dimostrazione
+
+La seconda lezione della settimana riprende la teoria di Fragmen. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+
+
+### La prova di Fragmen
+
+Riconosci il colpo esplosivo leggero nella prova predisposta. Spiega perché la qualificazione non equivalga all’assenza di conseguenze e perché un rumore isolato non costituisca una descrizione completa dell’effetto.
+
+
+### Il confronto conclusivo
+
+Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
 ## Anno V · Lezione 1 · Teoria
@@ -887,7 +961,7 @@ Il docente riprende le formule già apprese e propone confronti legati al tema d
 
 ### Un esercizio sulle conoscenze già apprese
 
-La lezione non introduce una nuova formula. Il docente seleziona esercizi distinti dal repertorio già studiato: Levioso, Lumos, Periculum, Wingardium leviosa, Accio, Colloshoo, Depulso, Alohomora, Arresto momentum, Colloportus, Descendo, Ventus, Depulso fortis, Diffindo, Reparo, Scorgify, Descendo frenges, Incendio, Saxa surgite. Lo scopo è rendere più precisa la scelta del bersaglio, l’esposizione dell’obiettivo e la lettura del risultato. Gli allievi motivano prima la formula pertinente alla situazione proposta. Se le informazioni non bastano per scegliere, indicano la domanda necessaria invece di tentare un’esecuzione arbitraria. Il consolidamento conserva gli anni di acquisizione delle formule e approfondisce il modo in cui esse vengono comprese.
+La lezione non introduce una nuova formula. Il docente seleziona esercizi distinti dal repertorio già studiato: Levioso, Lumos, Periculum, Wingardium leviosa, Accio, Colloshoo, Depulso, Alohomora, Arresto momentum, Colloportus, Descendo, Ventus, Confundo, Favilla, Fragmen, Depulso fortis, Diffindo, Reparo, Scorgify, Descendo frenges, Incendio, Saxa surgite. Lo scopo è rendere più precisa la scelta del bersaglio, l’esposizione dell’obiettivo e la lettura del risultato. Gli allievi motivano prima la formula pertinente alla situazione proposta. Se le informazioni non bastano per scegliere, indicano la domanda necessaria invece di tentare un’esecuzione arbitraria. Il consolidamento conserva gli anni di acquisizione delle formule e approfondisce il modo in cui esse vengono comprese.
 
 
 ### Rivedere una dimostrazione
