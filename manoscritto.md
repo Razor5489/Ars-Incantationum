@@ -18,9 +18,9 @@ Un incantesimo diventa oggetto di studio quando riusciamo a formulare una domand
 Il linguaggio dell'allievo merita la stessa attenzione dell'esecuzione. Attirare, respingere, sospendere e rallentare indicano relazioni differenti. Un oggetto che si avvicina non è semplicemente un oggetto che 'risponde alla magia': è un bersaglio di cui si osserva una variazione di posizione. Una persona sospesa non deve essere descritta automaticamente come una persona condotta lungo un percorso. Il libro insiste sulle distinzioni perché una parola generica può nascondere una conoscenza incompleta. Nelle lezioni si tornerà più volte sulle medesime domande, applicandole a risultati diversi, finché lo studente sarà capace di formularle autonomamente.
 
 
-### Il percorso delle due semestri
+### Il percorso dei due semestri
 
-Ogni anno comprende quattro lezioni distribuite in due semestri. La prima lezione di ciascuna semestre è teorica; la seconda riprende gli argomenti attraverso la pratica guidata e, quando prevista, l'acquisizione delle formule. I capitoli teorici restano disponibili come trattazione da leggere prima e dopo l'incontro. Il loro ordine non pretende che una spiegazione debba esaurirsi in pochi minuti. La lezione raccoglie i punti da discutere; il volume conserva il ragionamento, i confronti e le domande che permettono di ritornarvi. Quando un anno non introduce nuove formule, lo studio approfondisce quelle già apprese senza alterarne l'assegnazione.
+Ogni anno comprende quattro lezioni distribuite in due semestri. La prima lezione di ciascun semestre è teorica; la seconda riprende gli argomenti attraverso la pratica guidata e, quando prevista, l'acquisizione delle formule. I capitoli teorici restano disponibili come trattazione da leggere prima e dopo l'incontro. Il loro ordine non pretende che una spiegazione debba esaurirsi in pochi minuti. La lezione raccoglie i punti da discutere; il volume conserva il ragionamento, i confronti e le domande che permettono di ritornarvi. Quando un anno non introduce nuove formule, lo studio approfondisce quelle già apprese senza alterarne l'assegnazione.
 
 
 ### La misura delle conclusioni

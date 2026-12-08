@@ -1023,7 +1023,7 @@
           574,
           15.8,
           "b",
-          "Il percorso delle due semestri"
+          "Il percorso dei due semestri"
         ],
         [
           66,
@@ -1037,7 +1037,7 @@
           619,
           14.5,
           "r",
-          "lezione di ciascuna semestre è teorica; la seconda riprende gli argomenti"
+          "lezione di ciascun semestre è teorica; la seconda riprende gli argomenti"
         ],
         [
           66,
@@ -1083,7 +1083,7 @@
         ]
       ],
       "figures": [],
-      "text": "Prefazione · Il lettore e la disciplina\nL'arte di descrivere un incantesimo\nUn incantesimo diventa oggetto di studio quando riusciamo a formulare una\ndomanda precisa sul suo effetto. Vedere un cambiamento non basta ancora a\ncomprenderlo. Occorre riconoscere che cosa sia stato scelto come bersaglio,\nquale risultato fosse previsto e quali elementi dell'osservazione permettano di\nsostenere che quel risultato si sia verificato. Il presente trattato segue questo\nordine, dal primo riconoscimento fino ai confronti più avanzati. La teoria\nprecede ogni esercitazione perché dà un significato al gesto e un criterio con\ncui discuterne l'esito.\nIl compito delle parole\nIl linguaggio dell'allievo merita la stessa attenzione dell'esecuzione. Attirare,\nrespingere, sospendere e rallentare indicano relazioni differenti. Un oggetto che\nsi avvicina non è semplicemente un oggetto che 'risponde alla magia': è un\nbersaglio di cui si osserva una variazione di posizione. Una persona sospesa\nnon deve essere descritta automaticamente come una persona condotta lungo\nun percorso. Il libro insiste sulle distinzioni perché una parola generica può\nnascondere una conoscenza incompleta. Nelle lezioni si tornerà più volte sulle\nmedesime domande, applicandole a risultati diversi, finché lo studente sarà\ncapace di formularle autonomamente.\nIl percorso delle due semestri\nOgni anno comprende quattro lezioni distribuite in due semestri. La prima\nlezione di ciascuna semestre è teorica; la seconda riprende gli argomenti\nattraverso la pratica guidata e, quando prevista, l'acquisizione delle formule. I\ncapitoli teorici restano disponibili come trattazione da leggere prima e dopo\nl'incontro. Il loro ordine non pretende che una spiegazione debba esaurirsi in\npochi minuti. La lezione raccoglie i punti da discutere; il volume conserva il\nragionamento, i confronti e le domande che permettono di ritornarvi. Quando\nSemestre 1 = settimana 1 · Semestre 2 = settimana 2",
+      "text": "Prefazione · Il lettore e la disciplina\nL'arte di descrivere un incantesimo\nUn incantesimo diventa oggetto di studio quando riusciamo a formulare una\ndomanda precisa sul suo effetto. Vedere un cambiamento non basta ancora a\ncomprenderlo. Occorre riconoscere che cosa sia stato scelto come bersaglio,\nquale risultato fosse previsto e quali elementi dell'osservazione permettano di\nsostenere che quel risultato si sia verificato. Il presente trattato segue questo\nordine, dal primo riconoscimento fino ai confronti più avanzati. La teoria\nprecede ogni esercitazione perché dà un significato al gesto e un criterio con\ncui discuterne l'esito.\nIl compito delle parole\nIl linguaggio dell'allievo merita la stessa attenzione dell'esecuzione. Attirare,\nrespingere, sospendere e rallentare indicano relazioni differenti. Un oggetto che\nsi avvicina non è semplicemente un oggetto che 'risponde alla magia': è un\nbersaglio di cui si osserva una variazione di posizione. Una persona sospesa\nnon deve essere descritta automaticamente come una persona condotta lungo\nun percorso. Il libro insiste sulle distinzioni perché una parola generica può\nnascondere una conoscenza incompleta. Nelle lezioni si tornerà più volte sulle\nmedesime domande, applicandole a risultati diversi, finché lo studente sarà\ncapace di formularle autonomamente.\nIl percorso dei due semestri\nOgni anno comprende quattro lezioni distribuite in due semestri. La prima\nlezione di ciascun semestre è teorica; la seconda riprende gli argomenti\nattraverso la pratica guidata e, quando prevista, l'acquisizione delle formule. I\ncapitoli teorici restano disponibili come trattazione da leggere prima e dopo\nl'incontro. Il loro ordine non pretende che una spiegazione debba esaurirsi in\npochi minuti. La lezione raccoglie i punti da discutere; il volume conserva il\nragionamento, i confronti e le domande che permettono di ritornarvi. Quando\nSemestre 1 = settimana 1 · Semestre 2 = settimana 2",
       "folio": "5"
     },
     {
@@ -1522,9 +1522,19 @@
         "Periculum",
         "Wingardium leviosa"
       ],
-      "text": "Anno I\nLevioso\nLumos\nPericulum\nWingardium leviosa",
+      "text": "Anno I\nSemestre 1 (Settimana 1)\nLevioso\nLumos\nSemestre 2 (Settimana 2)\nPericulum\nWingardium leviosa",
       "folio": "9",
-      "art": "year1"
+      "art": "year1",
+      "semesterSpells": [
+        [
+          "Levioso",
+          "Lumos"
+        ],
+        [
+          "Periculum",
+          "Wingardium leviosa"
+        ]
+      ]
     },
     {
       "title": "Levioso",
@@ -3111,9 +3121,18 @@
         "Colloshoo",
         "Depulso"
       ],
-      "text": "Anno II\nAccio\nColloshoo\nDepulso",
+      "text": "Anno II\nSemestre 1 (Settimana 1)\nAccio\nColloshoo\nSemestre 2 (Settimana 2)\nDepulso",
       "folio": "20",
-      "art": "year2"
+      "art": "year2",
+      "semesterSpells": [
+        [
+          "Accio",
+          "Colloshoo"
+        ],
+        [
+          "Depulso"
+        ]
+      ]
     },
     {
       "title": "Accio",
@@ -4383,9 +4402,20 @@
         "Descendo",
         "Ventus"
       ],
-      "text": "Anno III\nAlohomora\nArresto momentum\nColloportus\nDescendo\nVentus",
+      "text": "Anno III\nSemestre 1 (Settimana 1)\nAlohomora\nArresto momentum\nColloportus\nSemestre 2 (Settimana 2)\nDescendo\nVentus",
       "folio": "29",
-      "art": "year3"
+      "art": "year3",
+      "semesterSpells": [
+        [
+          "Alohomora",
+          "Arresto momentum",
+          "Colloportus"
+        ],
+        [
+          "Descendo",
+          "Ventus"
+        ]
+      ]
     },
     {
       "title": "Alohomora",
@@ -6163,9 +6193,18 @@
         "Favilla",
         "Fragmen"
       ],
-      "text": "Anno IV\nConfundo\nFavilla\nFragmen",
+      "text": "Anno IV\nSemestre 1 (Settimana 1)\nConfundo\nFavilla\nSemestre 2 (Settimana 2)\nFragmen",
       "folio": "41",
-      "art": "year4"
+      "art": "year4",
+      "semesterSpells": [
+        [
+          "Confundo",
+          "Favilla"
+        ],
+        [
+          "Fragmen"
+        ]
+      ]
     },
     {
       "title": "Confundo",
@@ -7931,9 +7970,19 @@
         "Reparo",
         "Scorgify"
       ],
-      "text": "Anno V\nDepulso fortis\nDiffindo\nReparo\nScorgify",
+      "text": "Anno V\nSemestre 1 (Settimana 1)\nDepulso fortis\nDiffindo\nSemestre 2 (Settimana 2)\nReparo\nScorgify",
       "folio": "54",
-      "art": "year5"
+      "art": "year5",
+      "semesterSpells": [
+        [
+          "Depulso fortis",
+          "Diffindo"
+        ],
+        [
+          "Reparo",
+          "Scorgify"
+        ]
+      ]
     },
     {
       "title": "Depulso fortis",
@@ -9456,9 +9505,17 @@
         "Descendo frenges",
         "Incendio"
       ],
-      "text": "Anno VI\nDescendo frenges\nIncendio",
+      "text": "Anno VI\nSemestre 1 (Settimana 1)\nDescendo frenges\nSemestre 2 (Settimana 2)\nIncendio",
       "folio": "65",
-      "art": "year6"
+      "art": "year6",
+      "semesterSpells": [
+        [
+          "Descendo frenges"
+        ],
+        [
+          "Incendio"
+        ]
+      ]
     },
     {
       "title": "Descendo frenges",
@@ -10461,9 +10518,15 @@
       "names": [
         "Saxa surgite"
       ],
-      "text": "Anno VII\nSaxa surgite",
+      "text": "Anno VII\nSemestre 1 (Settimana 1)\nSaxa surgite\nSemestre 2 (Settimana 2)\nApprofondimento e ripasso",
       "folio": "72",
-      "art": "year7"
+      "art": "year7",
+      "semesterSpells": [
+        [
+          "Saxa surgite"
+        ],
+        []
+      ]
     },
     {
       "title": "Saxa surgite",
