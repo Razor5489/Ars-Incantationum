@@ -167,7 +167,8 @@
       "spells": [
         "Levioso",
         "Lumos"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 1,
@@ -177,7 +178,8 @@
       "spells": [
         "Levioso",
         "Lumos"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 1,
@@ -187,7 +189,8 @@
       "spells": [
         "Periculum",
         "Wingardium leviosa"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 1,
@@ -197,7 +200,8 @@
       "spells": [
         "Periculum",
         "Wingardium leviosa"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 2,
@@ -207,7 +211,8 @@
       "spells": [
         "Accio",
         "Colloshoo"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 2,
@@ -217,7 +222,8 @@
       "spells": [
         "Accio",
         "Colloshoo"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 2,
@@ -226,7 +232,8 @@
       "type": "teoria",
       "spells": [
         "Depulso"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 2,
@@ -235,7 +242,8 @@
       "type": "pratica",
       "spells": [
         "Depulso"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 3,
@@ -246,7 +254,8 @@
         "Alohomora",
         "Arresto momentum",
         "Colloportus"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 3,
@@ -257,7 +266,8 @@
         "Alohomora",
         "Arresto momentum",
         "Colloportus"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 3,
@@ -267,7 +277,8 @@
       "spells": [
         "Descendo",
         "Ventus"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 3,
@@ -277,7 +288,8 @@
       "spells": [
         "Descendo",
         "Ventus"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 4,
@@ -287,7 +299,8 @@
       "spells": [
         "Confundo",
         "Favilla"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 4,
@@ -297,7 +310,8 @@
       "spells": [
         "Confundo",
         "Favilla"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 4,
@@ -306,7 +320,8 @@
       "type": "teoria",
       "spells": [
         "Fragmen"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 4,
@@ -315,7 +330,8 @@
       "type": "pratica",
       "spells": [
         "Fragmen"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 5,
@@ -325,7 +341,8 @@
       "spells": [
         "Depulso fortis",
         "Diffindo"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 5,
@@ -335,7 +352,8 @@
       "spells": [
         "Depulso fortis",
         "Diffindo"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 5,
@@ -345,7 +363,8 @@
       "spells": [
         "Reparo",
         "Scorgify"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 5,
@@ -355,7 +374,8 @@
       "spells": [
         "Reparo",
         "Scorgify"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 6,
@@ -364,7 +384,8 @@
       "type": "teoria",
       "spells": [
         "Descendo frenges"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 6,
@@ -373,7 +394,8 @@
       "type": "pratica",
       "spells": [
         "Descendo frenges"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 6,
@@ -382,7 +404,8 @@
       "type": "teoria",
       "spells": [
         "Incendio"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 6,
@@ -391,7 +414,8 @@
       "type": "pratica",
       "spells": [
         "Incendio"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 7,
@@ -400,7 +424,8 @@
       "type": "teoria",
       "spells": [
         "Saxa surgite"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 7,
@@ -409,21 +434,24 @@
       "type": "pratica",
       "spells": [
         "Saxa surgite"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 7,
       "week": 2,
       "number": 3,
       "type": "teoria",
-      "spells": []
+      "spells": [],
+      "semester": 2
     },
     {
       "year": 7,
       "week": 2,
       "number": 4,
       "type": "consolidamento",
-      "spells": []
+      "spells": [],
+      "semester": 2
     }
   ]
 }

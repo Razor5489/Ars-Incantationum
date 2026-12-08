@@ -1,5 +1,7 @@
 # Ars Incantationum
 
+**Semestre 1 = settimana 1 · Semestre 2 = settimana 2.**
+
 Nathaniel Ashcombe
 
 
@@ -16,9 +18,9 @@ Un incantesimo diventa oggetto di studio quando riusciamo a formulare una domand
 Il linguaggio dell'allievo merita la stessa attenzione dell'esecuzione. Attirare, respingere, sospendere e rallentare indicano relazioni differenti. Un oggetto che si avvicina non è semplicemente un oggetto che 'risponde alla magia': è un bersaglio di cui si osserva una variazione di posizione. Una persona sospesa non deve essere descritta automaticamente come una persona condotta lungo un percorso. Il libro insiste sulle distinzioni perché una parola generica può nascondere una conoscenza incompleta. Nelle lezioni si tornerà più volte sulle medesime domande, applicandole a risultati diversi, finché lo studente sarà capace di formularle autonomamente.
 
 
-### Il percorso delle due settimane
+### Il percorso delle due semestri
 
-Ogni anno comprende quattro lezioni distribuite in due settimane. La prima lezione di ciascuna settimana è teorica; la seconda riprende gli argomenti attraverso la pratica guidata e, quando prevista, l'acquisizione delle formule. I capitoli teorici restano disponibili come trattazione da leggere prima e dopo l'incontro. Il loro ordine non pretende che una spiegazione debba esaurirsi in pochi minuti. La lezione raccoglie i punti da discutere; il volume conserva il ragionamento, i confronti e le domande che permettono di ritornarvi. Quando un anno non introduce nuove formule, lo studio approfondisce quelle già apprese senza alterarne l'assegnazione.
+Ogni anno comprende quattro lezioni distribuite in due semestri. La prima lezione di ciascuna semestre è teorica; la seconda riprende gli argomenti attraverso la pratica guidata e, quando prevista, l'acquisizione delle formule. I capitoli teorici restano disponibili come trattazione da leggere prima e dopo l'incontro. Il loro ordine non pretende che una spiegazione debba esaurirsi in pochi minuti. La lezione raccoglie i punti da discutere; il volume conserva il ragionamento, i confronti e le domande che permettono di ritornarvi. Quando un anno non introduce nuove formule, lo studio approfondisce quelle già apprese senza alterarne l'assegnazione.
 
 
 ### La misura delle conclusioni
@@ -54,7 +56,7 @@ Un confronto utile comincia dalle descrizioni. Due incantesimi possono avere una
 Una relazione è completa quando permette a un lettore assente di ricostruire il ragionamento essenziale. Non deve riprodurre ogni gesto, ma conservare l'obiettivo, la situazione iniziale, l'azione osservata e le conclusioni motivate. Un'incertezza dichiarata rende il testo più affidabile di una certezza inventata. La revisione del quaderno consiste nel cercare le frasi che affermano più di quanto sia stato osservato e nel correggerle. Così la scrittura diventa parte dello studio: non una trascrizione passiva, ma uno strumento per scoprire che cosa si è compreso e che cosa richieda ancora una spiegazione.
 
 
-## Anno I · Semestre 1 · Teoria
+## Anno I · Semestre 1 · Lezione 1 · Teoria
 
 
 ### Luce, segnalazione e movimento
@@ -108,12 +110,12 @@ La valutazione di una luce dipende anche dalle condizioni in cui viene osservata
 Una dimostrazione ben condotta comincia scegliendo un particolare ordinario da osservare, per esempio il bordo di una pagina. Lo scopo non è scoprire scritture nascoste, ma verificare come l'illuminazione aiuti la lettura. Se un allievo dichiara di aver rivelato qualcosa di segreto soltanto perché ora lo vede meglio, ha confuso un miglioramento della visibilità con una proprietà speciale. La prima lezione teorica insegna proprio a non oltrepassare ciò che l'esperienza consente di affermare. Nella pratica successiva il docente potrà chiedere una descrizione prima e dopo l'esecuzione, così da confrontare l'osservazione iniziale con quella finale.
 
 
-## Anno I · Semestre 2 · Apprendimento
+## Anno I · Semestre 1 · Lezione 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Levioso, Lumos. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Levioso, Lumos. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Levioso
@@ -131,12 +133,12 @@ Descrivi un particolare leggibile di una pagina prima e dopo l’illuminazione p
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno I · Semestre 3 · Teoria
+## Anno I · Semestre 2 · Lezione 3 · Teoria
 
 
 ### Due modi di preparare l'attenzione
 
-Nella prima settimana si studiano sospensione e luce; nella seconda segnalazione e movimento degli oggetti. Il confronto non impone una gerarchia di difficoltà: organizza le domande in due nuclei. Chi osserva una sospensione segue una persona e la sua posizione; chi osserva una sorgente luminosa distingue l'origine della luce da ciò che essa illumina. Successivamente l'attenzione si sposta verso la comunicazione di una posizione e verso un oggetto che cambia luogo. Il docente aiuterà la classe a trasferire il metodo, conservando la specificità di ciascuna formula.
+Nella primo semestre si studiano sospensione e luce; nella seconda segnalazione e movimento degli oggetti. Il confronto non impone una gerarchia di difficoltà: organizza le domande in due nuclei. Chi osserva una sospensione segue una persona e la sua posizione; chi osserva una sorgente luminosa distingue l'origine della luce da ciò che essa illumina. Successivamente l'attenzione si sposta verso la comunicazione di una posizione e verso un oggetto che cambia luogo. Il docente aiuterà la classe a trasferire il metodo, conservando la specificità di ciascuna formula.
 
 
 ## Periculum
@@ -185,12 +187,12 @@ Muovere un oggetto richiede un obiettivo più preciso del semplice desiderio di 
 Il rapporto con Levioso offre un utile esercizio di ragionamento. Entrambe le formule possono far pensare al distacco da terra, ma le loro descrizioni distinguono persone e oggetti, sospensione e movimento guidato. Non si tratta di cercare una formula migliore in assoluto: occorre scegliere quella pertinente alla domanda. In aula si potrà seguire un singolo oggetto, descrivendone la posizione a momenti successivi. La relazione finale deve consentire a un compagno assente di ricostruire il percorso senza aver visto la prova. Un racconto preciso vale più di un elenco di aggettivi sull'abilità dell'esecutore.
 
 
-## Anno I · Semestre 4 · Apprendimento
+## Anno I · Semestre 2 · Lezione 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Periculum, Wingardium leviosa. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Periculum, Wingardium leviosa. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Periculum
@@ -208,7 +210,7 @@ Indica l’oggetto e descrivi un percorso concordato con il docente. Nel resocon
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno II · Semestre 1 · Teoria
+## Anno II · Semestre 1 · Lezione 1 · Teoria
 
 
 ### Le direzioni e l'appoggio
@@ -262,12 +264,12 @@ Le scarpe hanno una funzione nella posizione del corpo: collegano il passo alla 
 Una buona relazione non si limita alla frase 'il compagno non si muove'. Deve spiegare quale elemento dell'esercizio consente di collegare la difficoltà all'adesione delle scarpe. Anche la decisione di restare fermo produce immobilità apparente, ma non dimostra un effetto magico. Questa distinzione permette al docente di introdurre il valore del confronto: si descrive prima una condizione ordinaria, poi quella osservata durante la prova. La descrizione disponibile non stabilisce durata, resistenza o modo di rimozione dell'adesione. Tali aspetti non devono essere colmati con supposizioni né trasformati in promesse agli altri studenti.
 
 
-## Anno II · Semestre 2 · Apprendimento
+## Anno II · Semestre 1 · Lezione 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Accio, Colloshoo. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Accio, Colloshoo. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Accio
@@ -285,12 +287,12 @@ Distingui l’adesione delle scarpe dalle reazioni del soggetto informato della 
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno II · Semestre 3 · Teoria
+## Anno II · Semestre 2 · Lezione 3 · Teoria
 
 
 ### Conservare il bersaglio nel ragionamento
 
-La prima settimana collega richiamo e adesione; la seconda approfondisce la repulsione e il confronto con le conoscenze precedenti. Gli oggetti scelti e le scarpe non sono dettagli intercambiabili. Descrivere il bersaglio permette di evitare estensioni arbitrarie della formula. Lo studente deve cominciare a riconoscere che l'ambiente conta nella valutazione: un percorso libero rende leggibile un richiamo, uno spazio oltre il bersaglio deve essere considerato in una repulsione, una posizione concordata aiuta a discutere l'adesione. Queste considerazioni preparano l'esercizio senza aggiungere facoltà alla magia.
+La primo semestre collega richiamo e adesione; la seconda approfondisce la repulsione e il confronto con le conoscenze precedenti. Gli oggetti scelti e le scarpe non sono dettagli intercambiabili. Descrivere il bersaglio permette di evitare estensioni arbitrarie della formula. Lo studente deve cominciare a riconoscere che l'ambiente conta nella valutazione: un percorso libero rende leggibile un richiamo, uno spazio oltre il bersaglio deve essere considerato in una repulsione, una posizione concordata aiuta a discutere l'adesione. Queste considerazioni preparano l'esercizio senza aggiungere facoltà alla magia.
 
 
 ## Depulso
@@ -316,12 +318,12 @@ Quando un oggetto viene respinto, l'attenzione dell'esecutore deve estendersi al
 Accio e Depulso possono essere studiati sullo stesso oggetto in momenti distinti, sotto la direzione del docente. Il confronto non serve a stabilire che ogni richiamo e ogni repulsione abbiano pari intensità, ma a rendere riconoscibili le direzioni delle due azioni. Gli appunti registrino posizione iniziale, movimento osservato e punto in cui termina la prova. Espressioni come 'più forte' devono riferirsi a un confronto dichiarato, non alla sola impressione dell'esecutore. Nel secondo anno l'obiettivo è imparare a collegare il nome della formula a un effetto preciso, mantenendo separati risultato, condizioni e valutazione personale.
 
 
-## Anno II · Semestre 4 · Apprendimento
+## Anno II · Semestre 2 · Lezione 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Depulso. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Depulso. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Depulso
@@ -334,7 +336,7 @@ Descrivi ciò che si trova oltre l’oggetto dimostrativo prima della repulsione
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno III · Semestre 1 · Teoria
+## Anno III · Semestre 1 · Lezione 1 · Teoria
 
 
 ### Accessi e variazioni del movimento
@@ -411,12 +413,12 @@ Una porta separa persone e ambienti. Prima di chiuderla, anche in una dimostrazi
 La relazione della prova deve distinguere tre elementi: la porta prima dell'esecuzione, l'azione osservata e la condizione finale. Se il passaggio era già chiuso, il risultato non è confrontabile nello stesso modo di una chiusura effettivamente osservata. Se la porta viene spinta da qualcuno, occorre dichiararlo. Un confronto ordinato con una successiva apertura potrà essere disposto dal docente, ma non deve diventare una gara a forzare l'accesso. Il valore della lezione sta nell'imparare a descrivere un cambiamento e a limitarne le conclusioni, rispettando la funzione e la disponibilità degli ambienti scolastici.
 
 
-## Anno III · Semestre 2 · Apprendimento
+## Anno III · Semestre 1 · Lezione 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Alohomora, Arresto momentum, Colloportus. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Alohomora, Arresto momentum, Colloportus. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Alohomora
@@ -439,12 +441,12 @@ Segui la porta dalla condizione iniziale alla chiusura. Distingui la chiusura os
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno III · Semestre 3 · Teoria
+## Anno III · Semestre 2 · Lezione 3 · Teoria
 
 
 ### L'informazione e il suo contesto
 
-La prima settimana affronta le porte e il rallentamento; la seconda lo schianto e il vento. Il docente farà riconoscere come cambi la domanda: una porta si apre o si chiude, un movimento rallenta, un bersaglio viene condotto a un impatto, una raffica si manifesta nello spazio. Nessuna di queste frasi può essere sostituita dalla sola affermazione che l'incantesimo è riuscito. Il risultato deve essere raccontato. Lo studente comincia così a costruire un linguaggio che gli permetta di discutere una dimostrazione senza dipendere dalla presenza di chi l'ha eseguita.
+La primo semestre affronta le porte e il rallentamento; la seconda lo schianto e il vento. Il docente farà riconoscere come cambi la domanda: una porta si apre o si chiude, un movimento rallenta, un bersaglio viene condotto a un impatto, una raffica si manifesta nello spazio. Nessuna di queste frasi può essere sostituita dalla sola affermazione che l'incantesimo è riuscito. Il risultato deve essere raccontato. Lo studente comincia così a costruire un linguaggio che gli permetta di discutere una dimostrazione senza dipendere dalla presenza di chi l'ha eseguita.
 
 
 ## Descendo
@@ -493,12 +495,12 @@ Prima della prova occorre osservare lo spazio interessato. Fogli sciolti, materi
 Durante una dimostrazione il docente può assegnare ai compagni punti di osservazione distinti e chiedere resoconti separati. Le differenze non rappresentano necessariamente errori: possono dipendere dalla posizione o dall'attenzione rivolta a elementi diversi. Si confronteranno poi le descrizioni, cercando quelle sostenute da elementi riconoscibili. Non si concluderà che l'incantatore possa dirigere ogni movimento dell'aria perché una singola raffica è stata osservata. La relazione finale deve spiegare quale fenomeno è stato cercato, quali indizi lo hanno reso riconoscibile e quali conseguenze ambientali richiedevano di essere considerate nella preparazione.
 
 
-## Anno III · Semestre 4 · Apprendimento
+## Anno III · Semestre 2 · Lezione 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Descendo, Ventus. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Descendo, Ventus. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Descendo
@@ -516,12 +518,12 @@ Prima della prova descrivi le condizioni dell’ambiente. Confronta gli indizi d
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno IV · Semestre 1 · Teoria
+## Anno IV · Semestre 1 · Lezione 1 · Teoria
 
 
 ### Confusione e manifestazione della fiamma
 
-Il quarto anno comprende Confundo, Favilla e Fragmen. Nella prima settimana si studiano la confusione delle persone e la generazione di una fiamma dalla bacchetta. Le due formule richiedono criteri di osservazione differenti: un comportamento del soggetto non si legge come una manifestazione luminosa. La teoria insegna quindi a distinguere l’effetto dichiarato, gli indizi osservati e le interpretazioni dell’allievo. La pratica della seconda lezione riprende separatamente ciascuna formula, nelle condizioni chiarite dal docente. Il confronto non aggiunge capacità agli incantesimi: rende più precisa la comprensione di ciò che ciascuno produce.
+Il quarto anno comprende Confundo, Favilla e Fragmen. Nella primo semestre si studiano la confusione delle persone e la generazione di una fiamma dalla bacchetta. Le due formule richiedono criteri di osservazione differenti: un comportamento del soggetto non si legge come una manifestazione luminosa. La teoria insegna quindi a distinguere l’effetto dichiarato, gli indizi osservati e le interpretazioni dell’allievo. La pratica della seconda lezione riprende separatamente ciascuna formula, nelle condizioni chiarite dal docente. Il confronto non aggiunge capacità agli incantesimi: rende più precisa la comprensione di ciò che ciascuno produce.
 
 
 ## Confundo
@@ -590,12 +592,12 @@ Il docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco
 Le formule che richiamano il fuoco possono essere riunite per un confronto, ma ciascuna mantiene la propria descrizione. Favilla viene riconosciuta dalla fiamma generata dalla bacchetta; il fatto di discutere un elemento comune non basta a spiegare allo stesso modo gli altri incantesimi. Un esercizio teorico consiste nel partire dalla definizione di Favilla e chiedere quali parole siano indispensabili per identificarla. La classe può poi confrontare una descrizione precisa con una generica, come “è apparso del fuoco”, e spiegare quali informazioni la seconda abbia perso. Il professore dispone così di un argomento per illustrare il valore delle categorie: aiutano a ordinare lo studio quando conservano le differenze fra le singole formule.
 
 
-## Anno IV · Semestre 2 · Apprendimento
+## Anno IV · Semestre 1 · Lezione 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Confundo, Favilla. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Confundo, Favilla. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Confundo
@@ -613,12 +615,12 @@ Segui l’origine della fiamma dalla bacchetta. Spiega in che cosa questa descri
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno IV · Semestre 3 · Teoria
+## Anno IV · Semestre 2 · Lezione 3 · Teoria
 
 
 ### Il colpo esplosivo leggero
 
-La seconda settimana è dedicata a Fragmen. Il risultato viene studiato come colpo esplosivo leggero, conservando entrambe le parti della descrizione. La qualificazione non equivale a un’assenza di conseguenze e non assegna una misura universale all’effetto. Il docente farà distinguere l’azione dal solo rumore e dalle impressioni degli osservatori, preparando una dimostrazione leggibile. Nella quarta lezione l’apprendimento pratico sarà confrontato con la spiegazione iniziale. Il quaderno dovrà conservare il bersaglio dell’esercizio, le condizioni predisposte e il risultato effettivamente seguito, senza trasformare una singola prova in una regola valida per ogni situazione.
+La secondo semestre è dedicata a Fragmen. Il risultato viene studiato come colpo esplosivo leggero, conservando entrambe le parti della descrizione. La qualificazione non equivale a un’assenza di conseguenze e non assegna una misura universale all’effetto. Il docente farà distinguere l’azione dal solo rumore e dalle impressioni degli osservatori, preparando una dimostrazione leggibile. Nella quarta lezione l’apprendimento pratico sarà confrontato con la spiegazione iniziale. Il quaderno dovrà conservare il bersaglio dell’esercizio, le condizioni predisposte e il risultato effettivamente seguito, senza trasformare una singola prova in una regola valida per ogni situazione.
 
 
 ## Fragmen
@@ -654,12 +656,12 @@ Se il docente chiede perché il colpo venga definito leggero, l'allievo deve rif
 Per spiegare la qualificazione di colpo leggero è importante dichiarare il riferimento del confronto, quando il docente ne propone uno. Il numero di oggetti mossi o l’impressione degli spettatori possono cambiare anche perché cambia la situazione: una disposizione diversa del materiale rende diverso ciò che si nota. La classe deve quindi chiedersi quali condizioni siano comparabili prima di formulare un giudizio sull’effetto. Il professore può presentare due resoconti e domandare quale consenta una conclusione meglio motivata. L’argomentazione dovrà conservare insieme la natura esplosiva del colpo e la sua qualificazione, collegandole al caso studiato senza trasformare una singola osservazione in una misura universale.
 
 
-## Anno IV · Semestre 4 · Apprendimento
+## Anno IV · Semestre 2 · Lezione 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Fragmen. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Fragmen. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Fragmen
@@ -672,7 +674,7 @@ Riconosci il colpo esplosivo leggero nella prova predisposta. Spiega perché la 
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno V · Semestre 1 · Teoria
+## Anno V · Semestre 1 · Lezione 1 · Teoria
 
 
 ### Potenziare, tagliare, riparare, pulire
@@ -726,12 +728,12 @@ Per rendere leggibile una prova di taglio il docente predispone un materiale dim
 La qualità dell'esercizio non si misura soltanto dalla rapidità. Un taglio ottenuto in una parte diversa da quella indicata dimostra una differenza fra intenzione e risultato che deve essere discussa, anche se l'effetto è evidente. La relazione descriva dove si trovava il materiale, quale parte era stata scelta e che cosa è stato osservato dopo la prova. Non si useranno persone come mezzi per rendere più convincente la dimostrazione. Il principio didattico è imparare a formulare un obiettivo delimitato e a valutarne l'esito con lo stesso rigore con cui si riconosce la natura dell'effetto.
 
 
-## Anno V · Semestre 2 · Apprendimento
+## Anno V · Semestre 1 · Lezione 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Depulso fortis, Diffindo. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Depulso fortis, Diffindo. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Depulso fortis
@@ -749,12 +751,12 @@ Descrivi il materiale dimostrativo e la parte indicata prima dell’esecuzione. 
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno V · Semestre 3 · Teoria
+## Anno V · Semestre 2 · Lezione 3 · Teoria
 
 
 ### L'aspetto finale non racconta tutto
 
-Nella prima settimana si affrontano potenziamento e taglio; nella seconda riparazione e pulizia. Il percorso rende evidente che una valutazione non può basarsi soltanto sulla soddisfazione davanti al risultato. Un oggetto diverso non è per questo riparato; un oggetto pulito non dimostra l'assenza di un danno. Lo studente deve conservare il problema iniziale nella relazione e confrontarlo con ciò che è stato verificato. Il docente richiederà spiegazioni che distinguano funzione, aspetto e interpretazione, preparando così il ragionamento dei corsi più avanzati.
+Nella primo semestre si affrontano potenziamento e taglio; nella seconda riparazione e pulizia. Il percorso rende evidente che una valutazione non può basarsi soltanto sulla soddisfazione davanti al risultato. Un oggetto diverso non è per questo riparato; un oggetto pulito non dimostra l'assenza di un danno. Lo studente deve conservare il problema iniziale nella relazione e confrontarlo con ciò che è stato verificato. Il docente richiederà spiegazioni che distinguano funzione, aspetto e interpretazione, preparando così il ragionamento dei corsi più avanzati.
 
 
 ## Reparo
@@ -803,12 +805,12 @@ Il docente farà descrivere la superficie prima dell'esecuzione e chiederà qual
 Scorgify e Reparo possono entrambe cambiare l'aspetto di un oggetto, ma le funzioni studiate sono differenti. Il confronto permette di spiegare perché l'osservazione finale debba essere collegata all'obiettivo iniziale. Se un recipiente viene pulito, non si è per questo dimostrato che un suo eventuale danno sia stato riparato. Se una parte appare nuovamente integra, non si può dedurre che ogni deposito sia stato eliminato. La relazione conclusiva nominerà separatamente il problema iniziale, la formula scelta e il risultato osservato. Questa disciplina del linguaggio rende lo studio dell'utilità quotidiana altrettanto rigoroso di quello degli effetti più vistosi.
 
 
-## Anno V · Semestre 4 · Apprendimento
+## Anno V · Semestre 2 · Lezione 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Reparo, Scorgify. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Reparo, Scorgify. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Reparo
@@ -826,12 +828,12 @@ Distingui il deposito da trattare dalle caratteristiche proprie della superficie
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno VI · Semestre 1 · Teoria
+## Anno VI · Semestre 1 · Lezione 1 · Teoria
 
 
 ### La responsabilità degli effetti avanzati
 
-Il sesto anno comprende Descendo frenges e Incendio. Il primo viene studiato come potenziamento di Descendo; il secondo per l'effetto di incendiare le persone. L'allievo deve saper affrontare descrizioni rilevanti senza sostituire la teoria con una ricerca di spettacolarità. Comprendere un effetto significa riconoscerne la natura, indicare ciò che è definito e non attribuirgli proprietà ulteriori. Nella prima settimana il confronto riguarda la continuità con lo schianto al terreno; nella seconda il bersaglio umano e il significato della scelta dell'azione.
+Il sesto anno comprende Descendo frenges e Incendio. Il primo viene studiato come potenziamento di Descendo; il secondo per l'effetto di incendiare le persone. L'allievo deve saper affrontare descrizioni rilevanti senza sostituire la teoria con una ricerca di spettacolarità. Comprendere un effetto significa riconoscerne la natura, indicare ciò che è definito e non attribuirgli proprietà ulteriori. Nella primo semestre il confronto riguarda la continuità con lo schianto al terreno; nella seconda il bersaglio umano e il significato della scelta dell'azione.
 
 
 ## Descendo frenges
@@ -857,12 +859,12 @@ Quando si studia un potenziamento, l'impressione prodotta sugli spettatori può 
 Il capitolo prepara lo studente a spiegare una continuità teorica e a riconoscere un limite della propria conoscenza. Se gli viene chiesto quanto sia più forte la variante, una risposta rigorosa non inventa un numero: richiama la descrizione di potenziamento e le condizioni che il docente dovrà precisare nella dimostrazione. La pratica non deve trasformare un'informazione incompleta in una promessa di padronanza. L'allievo presenterà prima un'analisi di Descendo, poi indicherà quali aspetti della variante richiedono osservazione e istruzione specifica. Saper formulare queste domande costituisce una parte reale dell'apprendimento.
 
 
-## Anno VI · Semestre 2 · Apprendimento
+## Anno VI · Semestre 1 · Lezione 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Descendo frenges. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Descendo frenges. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Descendo frenges
@@ -875,7 +877,7 @@ Presenta prima la spiegazione di Descendo. Annota poi le precisazioni del docent
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno VI · Semestre 3 · Teoria
+## Anno VI · Semestre 2 · Lezione 3 · Teoria
 
 
 ### La preparazione prima della dimostrazione
@@ -906,12 +908,12 @@ Una spiegazione può essere completa anche prima di una dimostrazione diretta. S
 Il docente può presentare una situazione in cui il bersaglio sia riconoscibile, ma l'area circostante non sia stata esaminata. L'allievo preparato deve spiegare perché l'identificazione della persona non risolva da sola la scelta dell'azione. La presenza di altri soggetti, la chiarezza dell'ordine e la possibilità di seguire l'intero esercizio restano elementi da valutare. La pratica verrà predisposta dal docente nelle condizioni che riterrà adatte; il testo non ne stabilisce effetti numerici, durata o procedure di neutralizzazione non descritte. La relazione finale dovrà mostrare tanto la comprensione dell'effetto quanto la consapevolezza della responsabilità che esso comporta.
 
 
-## Anno VI · Semestre 4 · Apprendimento
+## Anno VI · Semestre 2 · Lezione 4 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Incendio. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Incendio. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Incendio
@@ -924,12 +926,12 @@ Esponi l’effetto sul bersaglio umano e spiega quali condizioni il docente abbi
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno VII · Semestre 1 · Teoria
+## Anno VII · Semestre 1 · Lezione 1 · Teoria
 
 
 ### La complessità e il limite delle inferenze
 
-Il settimo anno introduce Saxa surgite nella sua assegnazione scolastica. Il golem di pietra costituisce un risultato complesso, la cui descrizione non definisce ogni facoltà o comportamento. La prima settimana dedica teoria e pratica alla comprensione della manifestazione secondo le indicazioni del docente. La seconda riprende l'intero percorso attraverso confronti argomentati delle formule già apprese. Il consolidamento non attribuisce al golem qualità nuove e non anticipa perfezionamenti successivi.
+Il settimo anno introduce Saxa surgite nella sua assegnazione scolastica. Il golem di pietra costituisce un risultato complesso, la cui descrizione non definisce ogni facoltà o comportamento. La primo semestre dedica teoria e pratica alla comprensione della manifestazione secondo le indicazioni del docente. La seconda riprende l'intero percorso attraverso confronti argomentati delle formule già apprese. Il consolidamento non attribuisce al golem qualità nuove e non anticipa perfezionamenti successivi.
 
 
 ## Saxa surgite
@@ -955,12 +957,12 @@ La presenza di una forma di pietra richiede di considerare l'ambiente in cui vie
 La trattazione scolastica resta limitata all'assegnazione del settimo anno. Non anticipa capacità appartenenti a perfezionamenti successivi e non colma le informazioni mancanti con racconti tradizionali. Un buon elaborato illustrerà il risultato previsto, le condizioni che renderebbero leggibile una dimostrazione e le domande ancora aperte. Se uno studente afferma che il golem obbedisce a qualunque ordine, deve poter indicare su quale insegnamento si fondi: tale proprietà non discende automaticamente dalla descrizione qui studiata. La pratica segue le precisazioni del docente; il compito del libro è fornire un metodo rigoroso per comprenderle e discuterle.
 
 
-## Anno VII · Semestre 2 · Apprendimento
+## Anno VII · Semestre 1 · Lezione 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Saxa surgite. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione del semestre riprende la teoria di Saxa surgite. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Saxa surgite
@@ -973,7 +975,7 @@ Riconosci il golem di pietra nella dimostrazione predisposta e descrivine la pre
 Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli abbia permesso di comprendere meglio. Il docente verifica insieme la conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione imprecisa viene corretta prima di essere usata come riferimento per il lavoro successivo. Il risultato della lezione deve restare leggibile anche a distanza di tempo, quando l’impressione immediata della dimostrazione sarà meno presente.
 
 
-## Anno VII · Semestre 3 · Teoria
+## Anno VII · Semestre 2 · Lezione 3 · Teoria
 
 
 ### Il lettore che sa porre domande
@@ -986,7 +988,7 @@ Al termine del percorso lo studente deve saper formulare domande migliori di que
 Il docente riprende le formule già apprese e propone confronti legati al tema della lezione. Gli allievi espongono le definizioni pertinenti e motivano le distinzioni che intendono usare. Quando una descrizione lascia aperto un aspetto, lo riconoscono e indicano quale informazione sarebbe necessaria per la dimostrazione. Il lavoro teorico non inventa un nuovo effetto: rende più accurato il rapporto fra il problema proposto e la conoscenza disponibile. Ogni confronto deve dichiarare il proprio criterio e conservare la specificità delle formule, evitando di considerare equivalenti risultati che si somigliano soltanto in parte.
 
 
-## Anno VII · Semestre 4 · Consolidamento
+## Anno VII · Semestre 2 · Lezione 4 · Consolidamento
 
 
 ### Un esercizio sulle conoscenze già apprese
